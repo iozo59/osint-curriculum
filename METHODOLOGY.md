@@ -1,0 +1,20 @@
+# Méthodologie pédagogique
+
+Cycle indicatif de 60 minutes : 10 min théorie, 10 min démonstration, 20 min exercice autonome, 10 min correction, 10 min pause. Révisions J+1, J+7 et J+30. Adapter la durée à la fatigue.
+
+Chaque exercice précise objectif, périmètre, outils autorisés et livrable. Pas de solution avant la réponse de l’apprenant. Distinguer travail autonome et assisté. Développer Oz après maîtrise manuelle des techniques.
+
+## Barème /20
+
+| Critère | Points |
+|---|---:|
+| Exactitude | 5 |
+| Méthodologie | 4 |
+| Sources et recoupement | 4 |
+| Traçabilité | 3 |
+| Autonomie | 2 |
+| Droit et éthique | 2 |
+
+Validation à 14/20. En dessous de 10 : reprise du cours ; 10–13 : exercices complémentaires. Un manquement éthique peut invalider un exercice. Examens aux semaines 4, 9, 13, 17 et 19.
+
+Objectifs indicatifs : 60 exercices, 25 CTF, 5 examens, 3 rapports publiables. Priorité à la qualité.
