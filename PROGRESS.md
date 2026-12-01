@@ -5,7 +5,7 @@ Aucune compétence validée à ce jour. Les notes ne sont ajoutées qu’après 
 | Leçon | État | Note | Autonomie |
 |---|---|---|---|
 | 01.01 | En consolidation | 12/20 ; 13/20 (diagnostics) | Supposée, non vérifiée |
-| 01.02 | À faire | — | — |
+| 01.02 | Cours présenté ; exercice à faire | — | — |
 | 01.03 | À faire | — | — |
 | 01.04 | À faire | — | — |
 | 01.05 | À faire | — | — |

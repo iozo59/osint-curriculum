@@ -1,3 +1,30 @@
-# assessments
+# IOZO / Évaluations
 
-Contenu à ajouter progressivement.
+[Accueil](../README.md) · [Carnet de notes](../NOTES.md) · [Progression](../PROGRESS.md) · [Barème](../METHODOLOGY.md) · [Exercices](../exercises/)
+
+## Diagnostic initial
+
+| Évaluation | Date | Note | État |
+|---|---|---:|---|
+| 001 — [Exercice 01.01](../exercises/S01/01.01/) | 01/12/2026 | 12/20 | À consolider |
+| 002 — [Exercice 01.01-B](../exercises/S01/01.01-B/) | 01/12/2026 | 13/20 | À consolider |
+
+[Lire le bilan diagnostique S01](diagnostics/S01.md). Ces exercices ont précédé l'enseignement détaillé de la méthode. Ils ne constituent pas des examens de phase ni des validations de compétence.
+
+## Examens de phase
+
+| Examen | Semaine | Compétences prévues | État |
+|---|---|---|---|
+| E01 | S04 | Méthodologie, droit et investigation documentaire | Prévu |
+| E02 | S09 | Investigation technique multi-sources | Prévu |
+| E03 | S13 | Investigation multidisciplinaire | Prévu |
+| E04 | S17 | Vérification d'une allégation et publication responsable | Prévu |
+| E05 | S19 | Investigation finale et soutenance autonome | Prévu |
+
+Les sujets seront communiqués au moment de l'évaluation. Les outils autorisés, le périmètre, le barème et les modalités d'assistance seront définis avant l'épreuve.
+
+## Validation
+
+Seuil : 14/20. Chaque exercice peut avoir un barème adapté à ses objectifs ; le barème général figure dans METHODOLOGY.md. Une correction guidée ne vaut pas validation autonome. Conserver les tentatives précédentes et distinguer les travaux assistés. Ne pas compter les examens prévus comme réalisés.
+
+**État au 1er décembre 2026 :** 2 évaluations diagnostiques, 0 examen de phase, 0 leçon validée. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).

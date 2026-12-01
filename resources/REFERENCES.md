@@ -1,0 +1,76 @@
+# Références documentaires / S01
+
+[Retour aux ressources](README.md) · [Cours 01.01](../modules/S01/01.01.md) · [Cours 01.02](../modules/S01/01.02.md)
+
+Références institutionnelles vérifiées le 1er décembre 2026. Pour les sources sans date explicite, la date de publication reste non déterminée. Les identifiants sont propres à ce catalogue.
+
+## F01 — Définition institutionnelle de l'OSINT
+
+- Organisme : Office of the Director of National Intelligence (ODNI) / CIA.
+- Document : [ODNI and CIA Release the Intelligence Community OSINT Strategy for 2024-2026](https://archive.dni.gov/index.php/newsroom/press-releases/press-releases-2024/3784-odni-and-cia-release-the-intelligence-community-osint-strategy-for-2024-2026).
+- Publication : 8 mars 2024 ; consultation : 1er décembre 2026.
+- Passage : paragraphe de définition de l'OSINT dans le communiqué.
+- Portée : définition de référence de la communauté américaine du renseignement, non définition juridique universelle.
+
+## F02 — Les catégories de sources
+
+- Organisme : ODNI.
+- Document : [What is Intelligence?](https://archive.dni.gov/index.php/what-we-do/what-is-intelligence).
+- Publication : date exacte non déterminée ; consultation : 1er décembre 2026.
+- Passage : description de l'OSINT et exemples de supports.
+- Portée : inventaire indicatif, à lire avec la définition plus précise de F01.
+
+## F03 — BBC Monitoring
+
+- Auteur : Chris Greenway / BBC Monitoring.
+- Document : [BBC Monitoring at 80](https://monitoring.bbc.co.uk/inside-bbcm/23).
+- Publication : date exacte non indiquée dans la page consultée ; consultation : 1er décembre 2026.
+- Passage : évocation de la Seconde Guerre mondiale et légende du lancement en 1939.
+- Portée : récit institutionnel rétrospectif, pas une archive contemporaine de 1939.
+
+## F04 — Historique américain des sources ouvertes
+
+- Organisme : CIA Museum.
+- Document : [Russian Atlas Procured by FBIS](https://www.cia.gov/legacy/museum/artifact/russian-atlas-procured-by-fbis/).
+- Publication : non déterminée ; consultation : 1er décembre 2026.
+- Passage : historique du FBIS (1941, 1946, 2005).
+- Portée : rétrospective institutionnelle ; ne suffit pas à établir l'histoire mondiale de l'OSINT.
+
+## F05 — Bellingcat
+
+- Organisme : Bellingcat.
+- Document : [Who We Are](https://www.bellingcat.com/about/who-we-are).
+- Publication : non déterminée ; consultation : 1er décembre 2026.
+- Passage : présentation et date de fondation (2014).
+- Portée : présentation par l'organisme lui-même ; source pertinente pour son identité et ses objectifs déclarés.
+
+## M01 — Protocole de Berkeley
+
+- Organismes : Haut-Commissariat des Nations unies aux droits de l'homme et Human Rights Center, University of California, Berkeley.
+- Document : *Berkeley Protocol on Digital Open Source Investigations*, HR/PUB/20/2, édition 2022.
+- [Édition française — OHCHR](https://www.ohchr.org/sites/default/files/2024-01/Berkeley-Protocol-French_0.pdf)
+- [Édition anglaise — UC Berkeley](https://humanrights.berkeley.edu/wp-content/uploads/archive/2024/02/Berkeley-Protocol.pdf)
+- Consultation : 1er décembre 2026 ; les § 116, 142 et 147 ont été contrôlés dans l'édition anglaise.
+- § 116 (p. 47) : objectifs, priorités et calendrier.
+- § 140 (p. 55) : caractère itératif de l'investigation.
+- § 142 (p. 56) : recherche structurée, question, documentation.
+- § 147 (p. 57) : appréciation préalable, minimisation et vie privée.
+- Portée : guide destiné aux enquêtes sur des violations du droit international ; adaptation méthodologique aux exercices OSINT, sans assimilation à une norme de droit français.
+
+## M02 — Impartialité et décisions d'enquête
+
+- Organisme : College of Policing.
+- Document : [Making good decisions](https://www.college.police.uk/guidance/conducting-effective-investigations/making-good-decisions).
+- Première publication : 28 août 2023 ; consultation : 1er décembre 2026.
+- Passages : impartialité, biais cognitifs, justification et enregistrement des décisions.
+- Portée : recommandations pour les investigations policières britanniques, transposées avec prudence à notre pédagogie.
+
+## D01 — Réutilisation des données publiées en ligne
+
+- Organisme : CNIL.
+- Document : [Recommandations pour les réutilisateurs de données publiées sur internet](https://www.cnil.fr/fr/recommandations-reutilisateurs-donnees-internet).
+- Consultation : 1er décembre 2026.
+- Passages : fiches 1, 2 et 5, sur qualification du traitement, base légale et minimisation.
+- Portée : recommandations françaises de protection des données ; les conditions juridiques précises seront étudiées dans les cours de droit.
+
+Voir aussi [LEGAL.md](LEGAL.md) pour les lectures juridiques prévues.

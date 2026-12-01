@@ -1,3 +1,20 @@
-# modules
+# IOZO / Modules de formation
 
-Contenu à ajouter progressivement.
+> Comprendre → pratiquer → vérifier → documenter.
+
+[Accueil](../README.md) · [Programme V1.1](../ROADMAP.md) · [Ressources](../resources/) · [Exercices](../exercises/) · [Glossaire](../glossary/) · [Évaluations](../assessments/)
+
+## S01 — Apprendre à cadrer une recherche
+
+| Leçon | Domaine | État |
+|---|---|---|
+| [01.01 — Définition et histoire de l'OSINT](S01/01.01.md) | Fondamentaux | Étudiée, en consolidation |
+| [01.02 — M01 : Comprendre et délimiter une problématique](S01/01.02.md) | Méthodologie | Cours présenté, exercice à faire |
+| 01.03 — M02 : Décomposer une affirmation | Méthodologie | Prévue |
+| 01.04 — D01 : Introduction au droit | Droit | Prévue |
+| 01.05 — M03 : Construire un plan de recherche | Méthodologie | Prévue |
+| 01.06 — R01 : Trouver une information et un document officiel | Recherche | Prévue |
+
+Les autres semaines seront documentées progressivement, conformément au [programme](../ROADMAP.md).
+
+Chaque fiche distingue les objectifs, la théorie, les exemples pédagogiques, la pratique et les références. Les réponses et corrections sont séparées des supports de cours. Les supports sont préparés avec l'assistance de ChatGPT ; ils ne constituent pas des productions autonomes de l'apprenant ni une qualification officielle.
