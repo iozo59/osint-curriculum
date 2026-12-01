@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Évolution des notes</title>
+<desc id="desc">Deux évaluations : 12 sur 20 puis 13 sur 20. Seuil de validation 14 sur 20.</desc>
+<rect width="900" height="420" rx="18" fill="#181825"/>
+<g font-family="sans-serif">
+<text x="34" y="34" fill="#b4befe" font-size="12" font-weight="bold" letter-spacing="3">IOZO / LEARNING LAB</text>
+<text x="34" y="65" fill="#cdd6f4" font-size="24" font-weight="bold">Évolution des notes</text>
+<text x="866" y="34" text-anchor="end" fill="#a6adc8" font-size="13">01.12.2026 · 2 évaluations</text>
+<rect x="34" y="86" width="832" height="296" rx="10" fill="#1e1e2e"/>
+<g stroke="#45475a" stroke-width="1">
+<path d="M92 106H840M92 162H840M92 218H840M92 274H840M92 330H840"/>
+</g>
+<g fill="#a6adc8" font-size="13" text-anchor="end">
+<text x="78" y="111">20</text><text x="78" y="167">15</text><text x="78" y="223">10</text><text x="78" y="279">5</text><text x="78" y="335">0</text>
+</g>
+<path d="M92 106V330H840" fill="none" stroke="#6c7086" stroke-width="1.2"/>
+<path d="M92 173.2H840" fill="none" stroke="#f9e2af" stroke-width="1.8" stroke-dasharray="7 6"/>
+<text x="828" y="164" text-anchor="end" fill="#f9e2af" font-size="12">Seuil : 14/20</text>
+<path d="M285 195.6L635 184.4" fill="none" stroke="#b4befe" stroke-width="3.5" stroke-linecap="round"/>
+<g fill="#b4befe" stroke="#1e1e2e" stroke-width="3"><circle cx="285" cy="195.6" r="7"/><circle cx="635" cy="184.4" r="7"/></g>
+<g fill="#cdd6f4" font-size="18" font-weight="bold" text-anchor="middle"><text x="285" y="225">12/20</text><text x="635" y="215">13/20</text></g>
+<g fill="#a6adc8" font-size="13" text-anchor="middle"><text x="285" y="354">001 · 01.01</text><text x="635" y="354">002 · 01.01-B</text></g>
+<g font-size="12" fill="#a6adc8"><circle cx="42" cy="402" r="4" fill="#b4befe"/><text x="54" y="406">Note obtenue</text><text x="866" y="406" text-anchor="end">Moyenne : 12,5/20 · Évolution : +1 point</text></g>
+</g></svg>

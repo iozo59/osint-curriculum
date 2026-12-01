@@ -4,7 +4,7 @@
 
 **RESEARCH · VERIFY · ANALYZE · DOCUMENT**
 
-[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md)
+[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md)
 
 `V1.0` · `DEC 2026 — APR 2027` · `FORMATION EN COURS`
 

@@ -1,10 +1,10 @@
 # Progression
 
-État initial : aucune compétence validée. Les notes ne sont ajoutées qu’après correction.
+Aucune compétence validée à ce jour. Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
 
 | Leçon | État | Note | Autonomie |
 |---|---|---|---|
-| 01.01 | À faire | — | — |
+| 01.01 | En consolidation | 12/20 ; 13/20 (diagnostics) | Supposée, non vérifiée |
 | 01.02 | À faire | — | — |
 | 01.03 | À faire | — | — |
 | 01.04 | À faire | — | — |

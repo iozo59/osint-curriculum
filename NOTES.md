@@ -1,0 +1,67 @@
+# IOZO / Carnet de notes
+
+> Suivi pédagogique des évaluations et de la progression réelle. Cursus indépendant, sans certification officielle.
+
+[Accueil](README.md) · [Programme](ROADMAP.md) · [Progression par leçon](PROGRESS.md) · [Barème](METHODOLOGY.md)
+
+## 01 / Bulletin de notes
+
+**Période :** décembre 2026 – avril 2027 · **Dernière mise à jour :** 1er décembre 2026
+
+| Indicateur | Résultat |
+|---|---:|
+| Évaluations notées | 2 |
+| Moyenne arithmétique | **12,5 / 20** |
+| Meilleure note | 13 / 20 |
+| Dernière note | 13 / 20 |
+| Évolution depuis la première note | +1 point |
+| Seuil de validation | 14 / 20 |
+| Leçons validées | 0 / 114 |
+
+## 02 / Évolution des résultats
+
+![Évolution des notes : 12/20 puis 13/20 ; seuil de validation 14/20](assets/grades.svg)
+
+Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
+
+## 03 / Historique des évaluations
+
+| N° | Date | Leçon / exercice | Type | Note /20 | État |
+|---:|---|---|---|---:|---|
+| 001 | 2026-12-01 | 01.01 — Premier exercice documentaire | Diagnostic | 12 | À consolider |
+| 002 | 2026-12-01 | 01.01-B — Investigation historique Linux | Consolidation diagnostique | 13 | À consolider |
+
+### Détail des barèmes
+
+| Critère | Maximum | 001 | 002 |
+|---|---:|---:|---:|
+| Exactitude | 5 | 3 | 3 |
+| Méthodologie | 4 | 2 | 2 |
+| Sources et recoupement | 4 | 2 | 2 |
+| Traçabilité | 3 | 1 | 2 |
+| Autonomie | 2 | 2 | 2 |
+| Droit et éthique | 2 | 2 | 2 |
+| **Total** | **20** | **12** | **13** |
+
+L’autonomie a été notée en supposant le respect des consignes, sans contrôle indépendant.
+
+## 04 / Appréciation pédagogique
+
+**Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
+
+**Axes de progression :** décomposition des affirmations, indépendance des sources, analyse des éléments trouvés, formulation d’une conclusion argumentée et contrôle des références.
+
+**Décision :** conserver les deux évaluations comme diagnostic initial. La leçon 01.01 reste en consolidation ; la validation sera réalisée après l’enseignement des bases méthodologiques, par un exercice inédit en autonomie.
+
+## 05 / Règles de suivi
+
+- Conserver chaque tentative notée, sans effacer les premières notes.
+- Distinguer diagnostic, exercice, CTF évalué, examen et investigation ; identifier explicitement les travaux assistés.
+- Calculer la moyenne générale sans coefficient, sur toutes les tentatives notées. Elle est indicative et ne représente pas le taux de compétences acquises.
+- Mettre à jour le graphique, les statistiques et les appréciations après chaque nouvelle évaluation ; vérifier la cohérence avec PROGRESS.md.
+- Ne pas attribuer de note ni de validation à une activité non évaluée. Les travaux assistés ne valident pas à eux seuls une compétence autonome.
+- Ne publier ni données personnelles inutiles ni éléments confidentiels des investigations.
+
+---
+
+**IOZO — Independent OSINT Learning Portfolio**
