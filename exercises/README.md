@@ -1,3 +1,14 @@
-# exercises
+# IOZO / Exercices pratiques
 
-Contenu à ajouter progressivement.
+[Accueil](../README.md) · [Programme](../ROADMAP.md) · [Carnet de notes](../NOTES.md)
+
+Les exercices publiés retracent les tentatives réelles de l'apprenant. Les réponses originales sont conservées sans correction silencieuse ; les énoncés et retours pédagogiques sont distincts. Les corrections sont rédigées avec l'assistance de ChatGPT, et non présentées comme des travaux autonomes de l'apprenant.
+
+## S01 — Fondamentaux et méthodologie
+
+| Exercice | Sujet | Note | État |
+|---|---|---:|---|
+| [01.01](S01/01.01/) | Définition de l'OSINT et Internet Archive | 12/20 | Diagnostic initial |
+| [01.01-B](S01/01.01-B/) | Histoire de Linux et licence GNU GPL | 13/20 | Consolidation diagnostique |
+
+Seuil de validation : 14/20. Les deux premières tentatives ont précédé l'enseignement détaillé de la méthodologie. Elles ne constituent pas une validation de la leçon.

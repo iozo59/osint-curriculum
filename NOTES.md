@@ -28,8 +28,8 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 
 | N° | Date | Leçon / exercice | Type | Note /20 | État |
 |---:|---|---|---|---:|---|
-| 001 | 2026-12-01 | 01.01 — Premier exercice documentaire | Diagnostic | 12 | À consolider |
-| 002 | 2026-12-01 | 01.01-B — Investigation historique Linux | Consolidation diagnostique | 13 | À consolider |
+| 001 | 2026-12-01 | [01.01 — Premier exercice documentaire](exercises/S01/01.01/) | Diagnostic | 12 | À consolider |
+| 002 | 2026-12-01 | [01.01-B — Investigation historique Linux](exercises/S01/01.01-B/) | Consolidation diagnostique | 13 | À consolider |
 
 ### Détail des barèmes
 
