@@ -4,7 +4,7 @@
 
 **RESEARCH · VERIFY · ANALYZE · DOCUMENT**
 
-[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md) · [Conventions](CONVENTIONS.md)
+[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Journal](JOURNAL.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md) · [Conventions](CONVENTIONS.md) · [Licence](LICENSE)
 
 `V1.1` · `DEC 2026 — APR 2027` · `FORMATION EN COURS`
 
@@ -56,6 +56,8 @@ Ces chiffres sont des objectifs, pas des résultats acquis. Les validations effe
 | [METHODOLOGY.md](METHODOLOGY.md) | Pédagogie, barème et validation |
 | [ETHICS.md](ETHICS.md) | Charte éthique |
 | [CONVENTIONS.md](CONVENTIONS.md) | Conventions et checklist de publication |
+| [JOURNAL.md](JOURNAL.md) | Journal de formation quotidien |
+| [LICENSE](LICENSE) | Licence CC BY-NC-SA 4.0 |
 | [CHANGELOG.md](CHANGELOG.md) | Historique du cursus |
 
 ## 05 / Investigation lab
@@ -65,6 +67,20 @@ Un environnement web personnel d’investigation est développé progressivement
 ## 06 / Research principles
 
 Respect du droit et de la vie privée, vérification des sources, intégrité des preuves, reproductibilité et transparence sur les incertitudes. Les publications respectent les règles des plateformes et la confidentialité des personnes.
+
+## 07 / License
+
+[CC BY-NC-SA 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) — [Texte intégral / Full license](LICENSE)
+
+Les contenus pédagogiques originaux de ce dépôt sont placés sous licence Creative Commons Attribution - Utilisation non commerciale - Partage dans les mêmes conditions 4.0 International, dans la mesure des droits détenus par leurs auteurs.
+
+Le partage et les adaptations à des fins non commerciales sont autorisés, sous réserve d'attribution, d'indication des modifications et de redistribution des adaptations sous la même licence ou une licence compatible, conformément au texte intégral.
+
+**Attribution suggérée :** IOZO (iozo59) — [OSINT Curriculum](https://github.com/iozo59/osint-curriculum), CC BY-NC-SA 4.0.
+
+Les citations, documents, images et autres éléments de tiers restent soumis à leurs droits et licences propres. Les droits sur les marques, les données personnelles et les autres droits non concédés par la licence ne sont pas inclus. Les éventuels logiciels feront l'objet d'une licence distincte explicitement indiquée.
+
+*Original educational materials are licensed under CC BY-NC-SA 4.0 International, to the extent that their authors hold the relevant rights. Third-party materials retain their own licenses. Software may be licensed separately.*
 
 ---
 

@@ -5,6 +5,8 @@
 - Réorganisation du programme : méthodologie, droit et pratique tout au long du cursus.
 - Ajout des premiers cours, ressources, exercices, évaluations et du carnet de notes.
 - Formalisation des conventions de rédaction, d’investigation et de publication dans [CONVENTIONS.md](CONVENTIONS.md).
+- Ajout du [journal de formation quotidien](JOURNAL.md) et intégration à la checklist de publication.
+- Adoption de la licence [CC BY-NC-SA 4.0 International](LICENSE) pour les contenus pédagogiques originaux.
 
 ## V1.0 — 2026-12-01
 

@@ -1,0 +1,58 @@
+# IOZO / Journal de formation
+
+> Un journal de bord quotidien pour documenter le travail effectué, les apprentissages et les décisions pédagogiques.
+
+[Accueil](README.md) · [Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Conventions](CONVENTIONS.md)
+
+## Fonctionnement
+
+Une entrée par journée de formation, classée chronologiquement, avec les activités réellement réalisées, les apprentissages, les difficultés rencontrées, les décisions et la prochaine étape. Indiquer le temps de travail uniquement s'il a été relevé. Distinguer les activités réalisées des activités prévues.
+
+Les notes détaillées restent dans NOTES.md, les validations dans PROGRESS.md et les évolutions structurantes dans CHANGELOG.md. Les entrées renvoient vers les documents concernés. Aucun renseignement personnel ou confidentiel n'est nécessaire dans ce journal public.
+
+## Décembre 2026
+
+### 2026-12-01 — Jour 001
+
+**Phase I · Semaine 01 · Lancement du cursus**
+
+**Temps de formation :** non mesuré.
+
+#### Travail réalisé
+
+- Mise en place de la vitrine professionnelle [IOZO](https://github.com/iozo59) : profil, identité visuelle, authentification SSH dédiée et dépôt de formation.
+- Construction du [programme pédagogique](ROADMAP.md) : 19 semaines, 114 unités, progression vers des investigations autonomes.
+- Étude de la [leçon 01.01 — Définition et histoire de l'OSINT](modules/S01/01.01.md).
+- Première [investigation documentaire sur Internet Archive](exercises/S01/01.01/) : 12/20.
+- [Exercice de consolidation sur l'histoire de Linux](exercises/S01/01.01-B/) : 13/20.
+- Création d'un [modèle de rapport](templates/investigation_template.md), du [carnet de notes](NOTES.md), de la [bibliothèque documentaire](resources/), du [glossaire bilingue](glossary/) et du [suivi des évaluations](assessments/).
+- Réorganisation du cursus en V1.1 : méthode et droit enseignés progressivement, davantage de pratique et CTF distribués sur les semaines.
+- Présentation du [cours 01.02 / M01 — Comprendre et délimiter une problématique](modules/S01/01.02.md) ; exercice non réalisé à ce stade.
+- Formalisation des [conventions de travail et de publication](CONVENTIONS.md).
+- Adoption de la [licence CC BY-NC-SA 4.0](LICENSE) pour permettre le partage non commercial des contenus pédagogiques originaux.
+
+#### Apprentissages et bilan
+
+Les deux exercices diagnostiques montrent une capacité à retrouver des sources originales. Ils mettent aussi en évidence les besoins de consolidation : traiter toutes les affirmations, distinguer la provenance et l'indépendance des sources, interpréter les preuves, conclure explicitement et contrôler les références.
+
+**Résultats :** 2 évaluations, moyenne de 12,5/20, progression de +1 point. Aucune leçon n'est encore validée. Voir le [bilan diagnostique](assessments/diagnostics/S01.md).
+
+#### Décisions pédagogiques
+
+Enseigner la méthode avant d'évaluer son application ; alterner théorie courte et pratique. Conserver les premières tentatives, sans réécriture rétroactive. Mettre à jour et vérifier le dépôt après chaque étape publiable.
+
+#### Prochaine séance prévue — 2026-12-02
+
+Objectif indicatif : 2 heures, pauses comprises.
+
+- Révision de M01, exercice de cadrage et correction : 40 min.
+- Pause : 10 min.
+- Cours M02 (décomposition des affirmations), exercice et correction : 45 min.
+- Pause : 10 min.
+- Mini-challenge adapté aux acquis : 15 min.
+
+Premier cours de droit (D01) en option, selon le temps disponible. Ce programme est prévisionnel, non une déclaration de travail effectué.
+
+---
+
+**IOZO — Independent OSINT Learning Portfolio**

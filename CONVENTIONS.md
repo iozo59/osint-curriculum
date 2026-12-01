@@ -26,9 +26,11 @@ Ce document centralise les conventions internes du cursus et du dépôt. Elles n
 | `ROADMAP.md` | Programme versionné |
 | `PROGRESS.md` | États et validations des leçons |
 | `NOTES.md` | Bulletin, historique, moyennes et appréciations |
+| `JOURNAL.md` | Journal quotidien : travail réalisé, bilan et prochaine étape |
 | `CONVENTIONS.md` | Règles internes et procédure de publication |
 | `METHODOLOGY.md` | Méthode pédagogique et barème |
 | `ETHICS.md` | Charte éthique |
+| `LICENSE` | Texte intégral de la licence CC BY-NC-SA 4.0 |
 | `CHANGELOG.md` | Évolutions significatives |
 | `modules/` | Cours et fiches techniques |
 | `resources/` | Références, droit, outils, entraînement |
@@ -122,6 +124,10 @@ Appliquer la [charte éthique](ETHICS.md) avant collecte, avant conservation et 
 - Vérifier les risques de divulgation indirecte (métadonnées, captures, chemins, données identifiantes). Anonymiser lorsque nécessaire.
 - Suspendre une action ou une diffusion en cas d'incertitude juridique ou éthique. Le contenu non publiable reste en local ; le portfolio peut présenter un bilan non sensible.
 
+### Licence des contenus pédagogiques
+
+Les contenus originaux, dans la limite des droits détenus par leurs auteurs, sont sous [CC BY-NC-SA 4.0](LICENSE). Conserver les attributions et les licences des éléments de tiers ; ne pas les placer sous notre licence sans autorisation. Les logiciels éventuels auront une licence propre. Vérifier les droits de redistribution avant chaque publication.
+
 ## 09 / Conventions Git
 
 Messages en anglais, courts, explicites, à l'impératif, selon le format `type: description` (périmètre facultatif : `type(scope): description`). Convention interne inspirée de Conventional Commits.
@@ -153,6 +159,7 @@ Vérifier tous les emplacements ci-dessous. Modifier uniquement ceux concernés 
 - [ ] `assessments/` : bilan et évaluations réalisées.
 - [ ] `NOTES.md` et `assets/grades.svg` : historique, moyenne, graphique, appréciations.
 - [ ] `PROGRESS.md` : état réel des leçons.
+- [ ] `JOURNAL.md` : compléter en fin de séance l’entrée du jour (travail réalisé, bilan, décisions et prochaine étape) ; renseigner la durée seulement si elle a été mesurée.
 - [ ] `templates/` : modèles améliorés si nécessaire.
 - [ ] `ROADMAP.md` : programme actualisé si nécessaire.
 - [ ] `README.md` et index : liens et navigation à jour.
