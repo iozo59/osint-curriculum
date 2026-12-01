@@ -4,9 +4,9 @@
 
 **RESEARCH · VERIFY · ANALYZE · DOCUMENT**
 
-[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md)
+[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md) · [Conventions](CONVENTIONS.md)
 
-`V1.0` · `DEC 2026 — APR 2027` · `FORMATION EN COURS`
+`V1.1` · `DEC 2026 — APR 2027` · `FORMATION EN COURS`
 
 </div>
 
@@ -55,6 +55,7 @@ Ces chiffres sont des objectifs, pas des résultats acquis. Les validations effe
 | [glossary/](glossary/) | Terminologie OSINT |
 | [METHODOLOGY.md](METHODOLOGY.md) | Pédagogie, barème et validation |
 | [ETHICS.md](ETHICS.md) | Charte éthique |
+| [CONVENTIONS.md](CONVENTIONS.md) | Conventions et checklist de publication |
 | [CHANGELOG.md](CHANGELOG.md) | Historique du cursus |
 
 ## 05 / Investigation lab

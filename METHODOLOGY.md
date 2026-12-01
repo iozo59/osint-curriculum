@@ -18,3 +18,7 @@ Chaque exercice précise objectif, périmètre, outils autorisés et livrable. P
 Validation à 14/20. En dessous de 10 : reprise du cours ; 10–13 : exercices complémentaires. Un manquement éthique peut invalider un exercice. Examens aux semaines 4, 9, 13, 17 et 19.
 
 Objectifs indicatifs : 60 exercices, 25 CTF, 5 examens, 3 rapports publiables. Priorité à la qualité.
+
+## Publication et documentation
+
+Après chaque étape, appliquer la checklist de [CONVENTIONS.md](CONVENTIONS.md) : vérifier tous les dossiers, compléter ceux concernés, contrôler la qualité et la confidentialité, préparer le commit puis publier et vérifier le push. Le contenu non publiable reste en local. L’apprenant garde la main sur le commit et le push.
