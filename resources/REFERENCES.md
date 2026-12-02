@@ -54,6 +54,7 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - § 116 (p. 47) : objectifs, priorités et calendrier.
 - § 140 (p. 55) : caractère itératif de l'investigation.
 - § 142 (p. 56) : recherche structurée, question, documentation.
+- § 144 (p. 57) : vigilance face aux biais cognitifs (référence de la révision du 2 décembre 2026).
 - § 147 (p. 57) : appréciation préalable, minimisation et vie privée.
 - Portée : guide destiné aux enquêtes sur des violations du droit international ; adaptation méthodologique aux exercices OSINT, sans assimilation à une norme de droit français.
 
@@ -63,7 +64,7 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - Document : [Making good decisions](https://www.college.police.uk/guidance/conducting-effective-investigations/making-good-decisions).
 - Première publication : 28 août 2023 ; consultation : 1er décembre 2026.
 - Passages : impartialité, biais cognitifs, justification et enregistrement des décisions.
-- Portée : recommandations pour les investigations policières britanniques, transposées avec prudence à notre pédagogie.
+- Portée : recommandations pour les investigations policières britanniques, transposées avec prudence à notre pédagogie. Lors de la révision du 2 décembre, l'accès à la page n'a pas permis une nouvelle vérification ; conserver la date de consultation initiale.
 
 ## D01 — Réutilisation des données publiées en ligne
 

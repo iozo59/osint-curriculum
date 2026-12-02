@@ -9,14 +9,18 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 et 01.02, y comp
 | Affirmation | Claim | Proposition dont on cherche à établir l'exactitude. | 01.01 |
 | Analyse | Analysis | Interprétation et mise en relation des éléments pertinents pour répondre à une question. | 01.01 |
 | Besoin en renseignement | Intelligence requirement | Question ou besoin précis auquel le renseignement doit répondre. | 01.01 |
+| Affirmation universelle | Universal claim | Affirmation portant sur la totalité des éléments d'un ensemble défini ; un contre-exemple établi suffit à l'infirmer. | 01.02 |
 | Biais de confirmation | Confirmation bias | Tendance à privilégier ce qui soutient une conviction ou une hypothèse initiale. | 01.02 |
+| Cadrage | Scoping | Définition préalable de la question, de l'objectif, du périmètre, des exclusions et des critères d'arrêt. | 01.02 |
 | Collecte | Collection | Acquisition des éléments pertinents pour l'enquête, dans le périmètre autorisé. | 01.01 |
 | Conclusion | Conclusion / assessment | Réponse argumentée à la problématique, avec ses incertitudes et ses limites. | 01.01 |
+| Contre-exemple | Counterexample | Cas établi qui contredit une affirmation universelle. | 01.02 |
 | Critère d'arrêt | Stopping criterion | Condition fixée pour terminer ou suspendre une recherche. | 01.02 |
 | Fiabilité | Reliability | Appréciation motivée de la confiance accordable à une source ou à un contenu dans un contexte précis. | 01.01 |
 | Hypothèse | Hypothesis | Explication possible qui reste à éprouver. | 01.01 |
 | Indépendance des sources | Source independence | Absence de dépendance pertinente entre les origines de plusieurs éléments censés se corroborer. | 01.01 |
 | Information accessible au public (PAI) | Publicly available information | Information accessible au public, à distinguer du renseignement produit par son exploitation. | 01.01 |
+| Interprétation opérationnelle | Operational definition | Définition précise d'un terme ou d'un critère afin de pouvoir l'appliquer et le vérifier. | 01.02 |
 | Investigation | Investigation | Démarche structurée de recherche et d'analyse visant à répondre à une question. | 01.01 |
 | Mandat | Mandate / scope of assignment | Cadre de la mission définissant son objectif, son autorisation et ses limites. | 01.02 |
 | Minimisation des données | Data minimisation | Limitation de la collecte et du traitement aux données nécessaires à leur finalité. | 01.02 |

@@ -53,6 +53,28 @@ Objectif indicatif : 2 heures, pauses comprises.
 
 Premier cours de droit (D01) en option, selon le temps disponible. Ce programme est prévisionnel, non une déclaration de travail effectué.
 
+### 2026-12-02 — Jour 002
+
+**Phase I · Semaine 01 · Méthodologie**
+
+**Temps de formation :** non mesuré ; séance en cours.
+
+#### Travail réalisé
+
+- Révision du [cours M01 — Cadrage](modules/S01/01.02.md).
+- [Exercice 01.02](exercises/S01/01.02/) sur une commune fictive, sans recherche demandée : 17/20. Première validation pédagogique.
+- Documentation du cours, de l'exercice original, de la correction, des références, du glossaire et du bulletin.
+
+#### Bilan intermédiaire
+
+Les cinq rubriques du cadrage sont présentes. À consolider : neutralité de l'objectif, définition des termes ambigus et critères d'arrêt opérationnels.
+
+**Résultats :** 3 évaluations, moyenne de 14/20, 1 leçon validée sur 114. La leçon 01.01 reste en consolidation.
+
+#### Suite prévue
+
+Pause, puis M02 — décomposer une affirmation ; mini-CTF selon le temps disponible. Ces activités ne sont pas encore réalisées.
+
 ---
 
 **IOZO — Independent OSINT Learning Portfolio**

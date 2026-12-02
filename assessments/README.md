@@ -11,6 +11,14 @@
 
 [Lire le bilan diagnostique S01](diagnostics/S01.md). Ces exercices ont précédé l'enseignement détaillé de la méthode. Ils ne constituent pas des examens de phase ni des validations de compétence.
 
+## Évaluations de leçons
+
+| Évaluation | Date | Note | État |
+|---|---|---:|---|
+| 003 — [M01 : cadrage](../exercises/S01/01.02/) | 2026-12-02 | 17/20 | Validée (autonomie supposée) |
+
+Le barème spécifique et la correction sont disponibles dans le [dossier d'exercice](../exercises/S01/01.02/CORRECTION.md).
+
 ## Examens de phase
 
 | Examen | Semaine | Compétences prévues | État |
@@ -27,4 +35,4 @@ Les sujets seront communiqués au moment de l'évaluation. Les outils autorisés
 
 Seuil : 14/20. Chaque exercice peut avoir un barème adapté à ses objectifs ; le barème général figure dans METHODOLOGY.md. Une correction guidée ne vaut pas validation autonome. Conserver les tentatives précédentes et distinguer les travaux assistés. Ne pas compter les examens prévus comme réalisés.
 
-**État au 1er décembre 2026 :** 2 évaluations diagnostiques, 0 examen de phase, 0 leçon validée. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).
+**État au 2 décembre 2026 :** 2 évaluations diagnostiques, 1 évaluation de leçon, 0 examen de phase, 1 leçon validée. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).

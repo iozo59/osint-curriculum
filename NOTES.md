@@ -6,21 +6,21 @@
 
 ## 01 / Bulletin de notes
 
-**Période :** décembre 2026 – avril 2027 · **Dernière mise à jour :** 1er décembre 2026
+**Période :** décembre 2026 – avril 2027 · **Dernière mise à jour :** 2 décembre 2026
 
 | Indicateur | Résultat |
 |---|---:|
-| Évaluations notées | 2 |
-| Moyenne arithmétique | **12,5 / 20** |
-| Meilleure note | 13 / 20 |
-| Dernière note | 13 / 20 |
-| Évolution depuis la première note | +1 point |
+| Évaluations notées | 3 |
+| Moyenne arithmétique | **14 / 20** |
+| Meilleure note | 17 / 20 |
+| Dernière note | 17 / 20 |
+| Évolution depuis la première note | +5 points |
 | Seuil de validation | 14 / 20 |
-| Leçons validées | 0 / 114 |
+| Leçons validées | 1 / 114 |
 
 ## 02 / Évolution des résultats
 
-![Évolution des notes : 12/20 puis 13/20 ; seuil de validation 14/20](assets/grades.svg)
+![Évolution des notes : 12/20, 13/20, puis 17/20 ; seuil de validation 14/20](assets/grades.svg)
 
 Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
 
@@ -30,8 +30,9 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 |---:|---|---|---|---:|---|
 | 001 | 2026-12-01 | [01.01 — Premier exercice documentaire](exercises/S01/01.01/) | Diagnostic | 12 | À consolider |
 | 002 | 2026-12-01 | [01.01-B — Investigation historique Linux](exercises/S01/01.01-B/) | Consolidation diagnostique | 13 | À consolider |
+| 003 | 2026-12-02 | [01.02 / M01 — Cadrage](exercises/S01/01.02/) | Méthodologie | 17 | Validée |
 
-### Détail des barèmes
+### Barème des diagnostics 001 et 002
 
 | Critère | Maximum | 001 | 002 |
 |---|---:|---:|---:|
@@ -45,6 +46,19 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 
 L’autonomie a été notée en supposant le respect des consignes, sans contrôle indépendant.
 
+### Barème spécifique M01 — 003
+
+| Critère | Maximum | 003 |
+|---|---:|---:|
+| Précision de la problématique | 5 | 5 |
+| Neutralité | 4 | 4 |
+| Pertinence de l'objectif | 3 | 2 |
+| Délimitation du périmètre | 5 | 4 |
+| Conditions de fin | 3 | 2 |
+| **Total** | **20** | **17** |
+
+Validation sous réserve du respect des consignes d'autonomie. Le barème est différent de celui des diagnostics ; ne pas assimiler l'évolution des notes à une mesure strictement comparable des mêmes compétences.
+
 ## 04 / Appréciation pédagogique
 
 **Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
@@ -52,6 +66,8 @@ L’autonomie a été notée en supposant le respect des consignes, sans contrô
 **Axes de progression :** décomposition des affirmations, indépendance des sources, analyse des éléments trouvés, formulation d’une conclusion argumentée et contrôle des références.
 
 **Décision :** conserver les deux évaluations comme diagnostic initial. La leçon 01.01 reste en consolidation ; la validation sera réalisée après l’enseignement des bases méthodologiques, par un exercice inédit en autonomie.
+
+**Bilan M01 (2 décembre) :** les cinq rubriques ont été traitées. Bonne formulation de la problématique, neutralité et exclusions pertinentes. À consolider : objectif sans présupposé, définition opérationnelle des termes et critères d'arrêt. Première leçon validée ; 01.01 reste en consolidation.
 
 ## 05 / Règles de suivi
 
