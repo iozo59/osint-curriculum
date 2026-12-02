@@ -66,6 +66,7 @@ Premier cours de droit (D01) en option, selon le temps disponible. Ce programme 
 - Documentation du cours, de l'exercice original, de la correction, des références, du glossaire et du bulletin.
 - Étude du [cours M02 — Décomposer une affirmation](modules/S01/01.03.md), puis [exercice 01.03](exercises/S01/01.03/) : 12/20, en consolidation.
 - Enrichissement de la bibliographie, du glossaire et du suivi des résultats.
+- Entraînement libre sur [Bellingcat Challenge](https://challenge.bellingcat.com/) : 6/6 challenges débutants affichés comme résolus sur une capture fournie par l'apprenant (6/118 au total). Recherche d'images principalement ; recherche documentaire à partir d'un prix de vente pour les statuettes égyptiennes ; recherche des enseignes commerciales et indices de nationalité des plaques d'immatriculation pour une géolocalisation en Allemagne. Méthodes décrites par l'apprenant ; durée et autonomie non vérifiées indépendamment. Activité non notée ; aucune validation supplémentaire de leçon.
 
 #### Bilan intermédiaire
 
@@ -77,7 +78,7 @@ M02 : la décomposition est globalement comprise, mais la matrice doit couvrir t
 
 #### Suite prévue
 
-Pause, puis mini-challenge ciblé sur la matrice et les verdicts, selon le temps disponible. Cette activité n'est pas encore réalisée.
+Après les exercices de méthodologie, alternance avec des challenges externes en entraînement libre. La consolidation ciblée de M02 reste à réaliser ultérieurement.
 
 ---
 
