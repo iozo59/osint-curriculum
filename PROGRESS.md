@@ -6,7 +6,7 @@ Une leçon validée à ce jour (01.02). Les notes ne sont ajoutées qu’après 
 |---|---|---|---|
 | 01.01 | En consolidation | 12/20 ; 13/20 (diagnostics) | Supposée, non vérifiée |
 | 01.02 | Validée | 17/20 | Supposée, non vérifiée |
-| 01.03 | À faire | — | — |
+| 01.03 | En consolidation | 12/20 | Supposée, non vérifiée |
 | 01.04 | À faire | — | — |
 | 01.05 | À faire | — | — |
 | 01.06 | À faire | — | — |

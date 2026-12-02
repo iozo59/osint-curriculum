@@ -10,17 +10,17 @@
 
 | Indicateur | Résultat |
 |---|---:|
-| Évaluations notées | 3 |
-| Moyenne arithmétique | **14 / 20** |
+| Évaluations notées | 4 |
+| Moyenne arithmétique | **13,5 / 20** |
 | Meilleure note | 17 / 20 |
-| Dernière note | 17 / 20 |
-| Évolution depuis la première note | +5 points |
+| Dernière note | 12 / 20 |
+| Évolution depuis la première note | 0 point |
 | Seuil de validation | 14 / 20 |
 | Leçons validées | 1 / 114 |
 
 ## 02 / Évolution des résultats
 
-![Évolution des notes : 12/20, 13/20, puis 17/20 ; seuil de validation 14/20](assets/grades.svg)
+![Évolution des notes : 12/20, 13/20, 17/20, 12/20 ; seuil de validation 14/20](assets/grades.svg)
 
 Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
 
@@ -31,6 +31,7 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 | 001 | 2026-12-01 | [01.01 — Premier exercice documentaire](exercises/S01/01.01/) | Diagnostic | 12 | À consolider |
 | 002 | 2026-12-01 | [01.01-B — Investigation historique Linux](exercises/S01/01.01-B/) | Consolidation diagnostique | 13 | À consolider |
 | 003 | 2026-12-02 | [01.02 / M01 — Cadrage](exercises/S01/01.02/) | Méthodologie | 17 | Validée |
+| 004 | 2026-12-02 | [01.03 / M02 — Décomposition](exercises/S01/01.03/) | Méthodologie | 12 | À consolider |
 
 ### Barème des diagnostics 001 et 002
 
@@ -59,6 +60,17 @@ L’autonomie a été notée en supposant le respect des consignes, sans contrô
 
 Validation sous réserve du respect des consignes d'autonomie. Le barème est différent de celui des diagnostics ; ne pas assimiler l'évolution des notes à une mesure strictement comparable des mêmes compétences.
 
+### Barème spécifique M02 — 004
+
+| Critère | Maximum | 004 |
+|---|---:|---:|
+| Exhaustivité de la décomposition | 5 | 4 |
+| Précision et neutralité des questions | 4 | 3 |
+| Ambiguïtés et présupposés | 4 | 2 |
+| Pertinence de la matrice | 4 | 2 |
+| Conditions de confirmation et d'infirmation | 3 | 1 |
+| **Total** | **20** | **12** |
+
 ## 04 / Appréciation pédagogique
 
 **Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
@@ -68,6 +80,8 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 **Décision :** conserver les deux évaluations comme diagnostic initial. La leçon 01.01 reste en consolidation ; la validation sera réalisée après l’enseignement des bases méthodologiques, par un exercice inédit en autonomie.
 
 **Bilan M01 (2 décembre) :** les cinq rubriques ont été traitées. Bonne formulation de la problématique, neutralité et exclusions pertinentes. À consolider : objectif sans présupposé, définition opérationnelle des termes et critères d'arrêt. Première leçon validée ; 01.01 reste en consolidation.
+
+**Bilan M02 (2 décembre) :** les idées principales et deux ambiguïtés ont été identifiées. À consolider : couverture de chaque affirmation dans la matrice, définition des termes et critères de verdict. Exercice inédit ciblé à prévoir ; aucune nouvelle validation.
 
 ## 05 / Règles de suivi
 

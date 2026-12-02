@@ -10,7 +10,7 @@
 |---|---|---|
 | [01.01 — Définition et histoire de l'OSINT](S01/01.01.md) | Fondamentaux | Étudiée, en consolidation |
 | [01.02 — M01 : Comprendre et délimiter une problématique](S01/01.02.md) | Méthodologie | Validée — 17/20 |
-| 01.03 — M02 : Décomposer une affirmation | Méthodologie | Prévue |
+| [01.03 — M02 : Décomposer une affirmation](S01/01.03.md) | Méthodologie | En consolidation — 12/20 |
 | 01.04 — D01 : Introduction au droit | Droit | Prévue |
 | 01.05 — M03 : Construire un plan de recherche | Méthodologie | Prévue |
 | 01.06 — R01 : Trouver une information et un document officiel | Recherche | Prévue |

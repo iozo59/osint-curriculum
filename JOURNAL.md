@@ -64,16 +64,20 @@ Premier cours de droit (D01) en option, selon le temps disponible. Ce programme 
 - Révision du [cours M01 — Cadrage](modules/S01/01.02.md).
 - [Exercice 01.02](exercises/S01/01.02/) sur une commune fictive, sans recherche demandée : 17/20. Première validation pédagogique.
 - Documentation du cours, de l'exercice original, de la correction, des références, du glossaire et du bulletin.
+- Étude du [cours M02 — Décomposer une affirmation](modules/S01/01.03.md), puis [exercice 01.03](exercises/S01/01.03/) : 12/20, en consolidation.
+- Enrichissement de la bibliographie, du glossaire et du suivi des résultats.
 
 #### Bilan intermédiaire
 
 Les cinq rubriques du cadrage sont présentes. À consolider : neutralité de l'objectif, définition des termes ambigus et critères d'arrêt opérationnels.
 
-**Résultats :** 3 évaluations, moyenne de 14/20, 1 leçon validée sur 114. La leçon 01.01 reste en consolidation.
+M02 : la décomposition est globalement comprise, mais la matrice doit couvrir toutes les affirmations et distinguer les verdicts confirmés, infirmés et indéterminés.
+
+**Résultats :** 4 évaluations, moyenne de 13,5/20, 1 leçon validée sur 114. Les leçons 01.01 et 01.03 restent en consolidation.
 
 #### Suite prévue
 
-Pause, puis M02 — décomposer une affirmation ; mini-CTF selon le temps disponible. Ces activités ne sont pas encore réalisées.
+Pause, puis mini-challenge ciblé sur la matrice et les verdicts, selon le temps disponible. Cette activité n'est pas encore réalisée.
 
 ---
 

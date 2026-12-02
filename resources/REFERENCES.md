@@ -66,6 +66,22 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - Passages : impartialité, biais cognitifs, justification et enregistrement des décisions.
 - Portée : recommandations pour les investigations policières britanniques, transposées avec prudence à notre pédagogie. Lors de la révision du 2 décembre, l'accès à la page n'a pas permis une nouvelle vérification ; conserver la date de consultation initiale.
 
+## M03 — Vérification des affirmations
+
+- Auteurs : Campbell Brooks, Philip Loft, House of Commons Library.
+- Document : [How to check facts](https://commonslibrary.parliament.uk/research-briefings/cbp-10820/).
+- Publication : 5 mai 2026 ; consultation : 2 décembre 2026.
+- Passages : « Working out what it’s possible to check » et « Corroborating the information ».
+- Portée : guide de fact-checking, notamment vérifiabilité et présupposés ; ne constitue pas une règle de droit français.
+
+## M04 — Logique et contre-exemples
+
+- Organisme : OpenStax, *Introduction to Philosophy*.
+- Document : [5.2 Logical Statements](https://openstax.org/books/introduction-philosophy/pages/5-2-logical-statements).
+- Consultation : 2 décembre 2026.
+- Passages : « Universal Statements » et « Counterexamples to Universal Statements ».
+- Portée : manuel d'introduction à la logique ; application pédagogique à l'OSINT, non norme d'investigation.
+
 ## D01 — Réutilisation des données publiées en ligne
 
 - Organisme : CNIL.
