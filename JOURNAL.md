@@ -99,6 +99,7 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 - IOZO Workbench : durcissement du serveur local, limitation des connexions et opérations simultanées, vérificateur de signature Mozilla autonome. 23 tests réussis, nouveau paquet portable construit et autocontrôle réussi avec données jetables. Validation graphique et audit de release encore à faire ; aucune nouvelle validation pédagogique ni modification du service installé.
 - IOZO Workbench : ajout d’un mode de démonstration graphique avec coffres simulés et profil Firefox temporaire ; 26/26 tests réussis, autocontrôle portable réussi et fenêtre Coffres ouverte. Validation manuelle des interactions à confirmer. Travail de développement assisté, non noté.
 - Retour utilisateur : formulaire Firefox refusé (403). Reproduction dans un navigateur temporaire : Origin null avec la politique no-referrer. Correction par same-origin, sans désactivation du contrôle d’origine ni du CSRF. 27/27 tests réussis, test de régression dans Firefox réussi (ouverture, fermeture, création simulées et Wiki), paquet reconstruit et autocontrôle réussi. Validation visuelle manuelle à confirmer.
+- Dépôt IOZO Workbench rendu public selon confirmation de l’apprenant. Intégration du module ExifTool dans la version de développement 0.2.0-dev : analyse locale isolée, SHA-256, recherche, groupes et export JSON. 37 tests réussis, test Firefox et autocontrôle du paquet réussis. Aucune photographie réelle analysée durant ces tests, aucun coffre réel utilisé ; travail assisté et non noté.
 
 #### Bilan intermédiaire
 
@@ -106,7 +107,7 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 
 #### Suite prévue
 
-Analyse complémentaire des cinq balises communiquées : distinction entre les indices EXIF/XMP de traitement sous Windows avec Lightroom et les caractéristiques d’un profil ICC. Les métadonnées concordantes ne sont pas nécessairement indépendantes ; fichier et authenticité non vérifiés. Intégration ExifTool dans Oz à étudier.
+Analyse complémentaire des cinq balises communiquées : distinction entre les indices EXIF/XMP de traitement sous Windows avec Lightroom et les caractéristiques d’un profil ICC. Les métadonnées concordantes ne sont pas nécessairement indépendantes ; fichier et authenticité non vérifiés. Poursuivre la formation avec M03 — construire un plan de recherche. Tester manuellement l’interface Métadonnées et poursuivre la validation de Workbench lors d’une séance distincte.
 
 ---
 
