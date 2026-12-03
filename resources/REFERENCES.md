@@ -90,4 +90,10 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - Passages : fiches 1, 2 et 5, sur qualification du traitement, base légale et minimisation.
 - Portée : recommandations françaises de protection des données ; les conditions juridiques précises seront étudiées dans les cours de droit.
 
-Voir aussi [LEGAL.md](LEGAL.md) pour les lectures juridiques prévues.
+Vérification de la page CNIL actualisée le 2026-12-03.
+
+## Références juridiques du cours 01.04
+
+Les articles étudiés (Code pénal 323-1, Code civil 9, RGPD 4–6, CPI L122-4 et L122-5) sont recensés individuellement dans le [référentiel juridique](LEGAL.md), avec liens officiels, version, date de consultation, application et limites. La référence CNIL D01 de cette bibliographie correspond au document également cité comme D05 lors de la présentation du cours ; ne pas créer de doublon.
+
+Le contrôle du 2026-12-03 a utilisé Légifrance et les reproductions du RGPD publiées par la CNIL. EUR-Lex n'a pas permis la lecture directe. Les références prévues mais non encore étudiées restent séparées dans LEGAL.md.

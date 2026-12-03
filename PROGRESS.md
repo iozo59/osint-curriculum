@@ -1,13 +1,13 @@
 # Progression
 
-Une leçon validée à ce jour (01.02). Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
+Deux leçons validées à ce jour (01.02 et 01.04). Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
 
 | Leçon | État | Note | Autonomie |
 |---|---|---|---|
 | 01.01 | En consolidation | 12/20 ; 13/20 (diagnostics) | Supposée, non vérifiée |
 | 01.02 | Validée | 17/20 | Supposée, non vérifiée |
 | 01.03 | En consolidation | 12/20 | Supposée, non vérifiée |
-| 01.04 | À faire | — | — |
+| 01.04 | Validée | 17/20 | Supposée, non vérifiée |
 | 01.05 | À faire | — | — |
 | 01.06 | À faire | — | — |
 | 02.01 | À faire | — | — |

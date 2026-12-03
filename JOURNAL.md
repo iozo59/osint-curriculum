@@ -80,6 +80,28 @@ M02 : la décomposition est globalement comprise, mais la matrice doit couvrir t
 
 Après les exercices de méthodologie, alternance avec des challenges externes en entraînement libre. La consolidation ciblée de M02 reste à réaliser ultérieurement.
 
+
+### 2026-12-03 — Jour 003
+
+**Phase I · Semaine 01 · Droit et méthodologie**
+
+**Temps de formation :** non mesuré ; séance en cours.
+
+#### Travail réalisé
+
+- Étude du [cours D01 — Introduction au droit](modules/S01/01.04.md).
+- [Exercice juridique 01.04](exercises/S01/01.04/) : quatre décisions sur des situations fictives, réponse dictée, 17/20.
+- Création du [référentiel juridique](resources/LEGAL.md) par catégorie, avec identifiants, titres explicites, textes officiels et applications.
+- Mise à jour du bulletin, du glossaire, de la bibliographie et de la progression.
+
+#### Bilan intermédiaire
+
+**Résultats :** 5 évaluations, moyenne de 14,2/20, 2 leçons validées sur 114. La précision des articles reste à travailler ; les quatre décisions juridiques sont pertinentes.
+
+#### Suite prévue
+
+Atelier de découverte d'un outil OSINT, sans notation, si le temps le permet ; aucune réalisation déclarée à ce stade.
+
 ---
 
 **IOZO — Independent OSINT Learning Portfolio**

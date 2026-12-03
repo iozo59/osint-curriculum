@@ -6,21 +6,21 @@
 
 ## 01 / Bulletin de notes
 
-**Période :** décembre 2026 – avril 2027 · **Dernière mise à jour :** 2 décembre 2026
+**Période :** décembre 2026 – avril 2027 · **Dernière mise à jour :** 3 décembre 2026
 
 | Indicateur | Résultat |
 |---|---:|
-| Évaluations notées | 4 |
-| Moyenne arithmétique | **13,5 / 20** |
+| Évaluations notées | 5 |
+| Moyenne arithmétique | **14,2 / 20** |
 | Meilleure note | 17 / 20 |
-| Dernière note | 12 / 20 |
-| Évolution depuis la première note | 0 point |
+| Dernière note | 17 / 20 |
+| Évolution depuis la première note | +5 points |
 | Seuil de validation | 14 / 20 |
-| Leçons validées | 1 / 114 |
+| Leçons validées | 2 / 114 |
 
 ## 02 / Évolution des résultats
 
-![Évolution des notes : 12/20, 13/20, 17/20, 12/20 ; seuil de validation 14/20](assets/grades.svg)
+![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20 ; seuil de validation 14/20](assets/grades.svg)
 
 Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
 
@@ -32,6 +32,7 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 | 002 | 2026-12-01 | [01.01-B — Investigation historique Linux](exercises/S01/01.01-B/) | Consolidation diagnostique | 13 | À consolider |
 | 003 | 2026-12-02 | [01.02 / M01 — Cadrage](exercises/S01/01.02/) | Méthodologie | 17 | Validée |
 | 004 | 2026-12-02 | [01.03 / M02 — Décomposition](exercises/S01/01.03/) | Méthodologie | 12 | À consolider |
+| 005 | 2026-12-03 | [01.04 / D01 — Introduction au droit](exercises/S01/01.04/) | Droit | 17 | Validée |
 
 ### Barème des diagnostics 001 et 002
 
@@ -71,6 +72,16 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 | Conditions de confirmation et d'infirmation | 3 | 1 |
 | **Total** | **20** | **12** |
 
+### Barème spécifique D01 — 005
+
+| Situation | Maximum | 005 |
+|---|---:|---:|
+| A — Publication officielle | 5 | 4 |
+| B — Authentification | 5 | 4 |
+| C — Vie privée et données personnelles | 5 | 5 |
+| D — Droit d'auteur | 5 | 4 |
+| **Total** | **20** | **17** |
+
 ## 04 / Appréciation pédagogique
 
 **Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
@@ -82,6 +93,8 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 **Bilan M01 (2 décembre) :** les cinq rubriques ont été traitées. Bonne formulation de la problématique, neutralité et exclusions pertinentes. À consolider : objectif sans présupposé, définition opérationnelle des termes et critères d'arrêt. Première leçon validée ; 01.01 reste en consolidation.
 
 **Bilan M02 (2 décembre) :** les idées principales et deux ambiguïtés ont été identifiées. À consolider : couverture de chaque affirmation dans la matrice, définition des termes et critères de verdict. Exercice inédit ciblé à prévoir ; aucune nouvelle validation.
+
+**Bilan D01 (3 décembre) :** quatre décisions juridiques pertinentes. À consolider : précision des références légales (323-1 et non 223-1), distinction entre annonce et ouverture réelle, vérification des droits de publication. Deuxième leçon validée.
 
 ## 05 / Règles de suivi
 

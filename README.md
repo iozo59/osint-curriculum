@@ -4,7 +4,7 @@
 
 **RESEARCH · VERIFY · ANALYZE · DOCUMENT**
 
-[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Journal](JOURNAL.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md) · [Conventions](CONVENTIONS.md) · [Licence](LICENSE)
+[Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Journal](JOURNAL.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md) · [Droit](resources/LEGAL.md) · [Conventions](CONVENTIONS.md) · [Licence](LICENSE)
 
 `V1.1` · `DEC 2026 — APR 2027` · `FORMATION EN COURS`
 
@@ -52,6 +52,7 @@ Ces chiffres sont des objectifs, pas des résultats acquis. Les validations effe
 | [exercises/](exercises/) | Exercices publiables |
 | [assessments/](assessments/) | Évaluations |
 | [resources/](resources/) | Documentation et outils |
+| [Référentiel juridique](resources/LEGAL.md) | Articles de loi classés par catégorie |
 | [glossary/](glossary/) | Terminologie OSINT |
 | [METHODOLOGY.md](METHODOLOGY.md) | Pédagogie, barème et validation |
 | [ETHICS.md](ETHICS.md) | Charte éthique |

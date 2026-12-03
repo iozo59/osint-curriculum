@@ -153,7 +153,7 @@ L'apprenant conserve la main sur le commit et le push, sauf autorisation explici
 Vérifier tous les emplacements ci-dessous. Modifier uniquement ceux concernés par l'étape ; ne pas fabriquer de contenu ou de résultats pour remplir une rubrique.
 
 - [ ] `modules/` : cours, exemples et références.
-- [ ] `resources/` : sources, outils et lectures.
+- [ ] `resources/` : sources, outils et lectures ; après chaque cours de droit, compléter [LEGAL.md](resources/LEGAL.md) (catégorie, article, titre explicite, lien officiel, version, vérification, application et limites).
 - [ ] `glossary/` : nouvelles notions et vocabulaire bilingue.
 - [ ] `exercises/` : énoncés, réponses originales, corrections ou versions révisées.
 - [ ] `assessments/` : bilan et évaluations réalisées.

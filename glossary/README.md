@@ -2,13 +2,15 @@
 
 [Accueil](../README.md) · [Cours](../modules/) · [Références](../resources/REFERENCES.md)
 
-Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.03, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
+Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
 
 | Français / terme | Anglais | Définition de travail | Leçon |
 |---|---|---|---|
+| Accès frauduleux | Unauthorized access | Accès ou maintien frauduleux dans un système informatique ; qualification à vérifier selon les faits (Code pénal, 323-1). | 01.04 |
 | Affirmation | Claim | Proposition dont on cherche à établir l'exactitude. | 01.01 |
 | Affirmation vérifiable | Verifiable claim | Proposition dont l'exactitude peut être examinée à partir d'éléments pertinents. | 01.03 |
 | Analyse | Analysis | Interprétation et mise en relation des éléments pertinents pour répondre à une question. | 01.01 |
+| Base légale | Lawful basis | Fondement juridique du traitement de données personnelles, lorsque le RGPD s’applique. | 01.04 |
 | Besoin en renseignement | Intelligence requirement | Question ou besoin précis auquel le renseignement doit répondre. | 01.01 |
 | Affirmation universelle | Universal claim | Affirmation portant sur la totalité des éléments d'un ensemble défini ; un contre-exemple établi suffit à l'infirmer. | 01.02 |
 | Biais de confirmation | Confirmation bias | Tendance à privilégier ce qui soutient une conviction ou une hypothèse initiale. | 01.02 |
@@ -18,6 +20,8 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.03, y comp
 | Conclusion | Conclusion / assessment | Réponse argumentée à la problématique, avec ses incertitudes et ses limites. | 01.01 |
 | Contre-exemple | Counterexample | Cas établi qui contredit une affirmation universelle. | 01.02 |
 | Critère d'arrêt | Stopping criterion | Condition fixée pour terminer ou suspendre une recherche. | 01.02 |
+| Donnée personnelle | Personal data | Information se rapportant à une personne physique identifiée ou identifiable. | 01.04 |
+| Droit d’auteur | Copyright / authors’ rights | Droits protégeant les œuvres, notamment leur reproduction et leur représentation. | 01.04 |
 | Décomposition d'une affirmation | Claim decomposition | Séparation d'une phrase complexe en propositions vérifiables. | 01.03 |
 | Fiabilité | Reliability | Appréciation motivée de la confiance accordable à une source ou à un contenu dans un contexte précis. | 01.01 |
 | Hypothèse | Hypothesis | Explication possible qui reste à éprouver. | 01.01 |
@@ -26,6 +30,7 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.03, y comp
 | Interprétation opérationnelle | Operational definition | Définition précise d'un terme ou d'un critère afin de pouvoir l'appliquer et le vérifier. | 01.02 |
 | Investigation | Investigation | Démarche structurée de recherche et d'analyse visant à répondre à une question. | 01.01 |
 | Lacune probatoire | Evidence gap | Élément de preuve manquant pour évaluer une affirmation. | 01.03 |
+| Licéité du traitement | Lawfulness of processing | Conformité du traitement aux exigences de licéité applicables, notamment la base légale. | 01.04 |
 | Mandat | Mandate / scope of assignment | Cadre de la mission définissant son objectif, son autorisation et ses limites. | 01.02 |
 | Matrice de vérification | Claim verification matrix | Tableau reliant chaque affirmation à des pistes, sources et verdicts. | 01.03 |
 | Minimisation des données | Data minimisation | Limitation de la collecte et du traitement aux données nécessaires à leur finalité. | 01.02 |
@@ -41,7 +46,9 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.03, y comp
 | Résultats / constatations | Findings | Éléments établis au terme de la recherche et de l'analyse. | 01.01 |
 | Source ouverte | Open source | Source accessible par des moyens licites ouverts au public, éventuellement sous inscription ou abonnement. | 01.01 |
 | Source primaire | Primary source | Document, observation ou témoignage directement lié au fait étudié. Son statut ne garantit pas sa fiabilité. | 01.01 |
+| Traitement | Processing | Opérations appliquées aux données personnelles, dont collecte, conservation, consultation, analyse et diffusion. | 01.04 |
 | Traçabilité | Traceability | Documentation permettant de retrouver les sources, les étapes et les décisions. | 01.01 |
+| Vie privée | Privacy | Sphère de vie protégée par le droit, notamment l’article 9 du Code civil. | 01.04 |
 | Vérification | Verification | Examen de la provenance, de la cohérence et de l'exactitude des éléments. | 01.01 |
 
-Sources de référence : [ODNI / F01](../resources/REFERENCES.md#f01--définition-institutionnelle-de-losint), [Protocole de Berkeley / M01](../resources/REFERENCES.md#m01--protocole-de-berkeley), [College of Policing / M02](../resources/REFERENCES.md#m02--impartialité-et-décisions-denquête) et [CNIL / D01](../resources/REFERENCES.md#d01--réutilisation-des-données-publiées-en-ligne). Le vocabulaire juridique sera précisé lors des cours de droit.
+Sources de référence : [ODNI / F01](../resources/REFERENCES.md#f01--définition-institutionnelle-de-losint), [Protocole de Berkeley / M01](../resources/REFERENCES.md#m01--protocole-de-berkeley), [College of Policing / M02](../resources/REFERENCES.md#m02--impartialité-et-décisions-denquête) et [CNIL / D01](../resources/REFERENCES.md#d01--réutilisation-des-données-publiées-en-ligne). Voir également le [référentiel juridique](../resources/LEGAL.md) pour les définitions légales et leur portée.

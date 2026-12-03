@@ -1,5 +1,11 @@
 # Historique
 
+## 2026-12-03 — Référentiel juridique
+
+- Transformation de resources/LEGAL.md en catalogue évolutif des articles de droit étudiés, classés par domaine.
+- Ajout des liens de navigation et de la mise à jour juridique à la checklist.
+- Documentation du cours 01.04 et de son évaluation.
+
 ## V1.1 — 2026-12-01
 
 - Réorganisation du programme : méthodologie, droit et pratique tout au long du cursus.

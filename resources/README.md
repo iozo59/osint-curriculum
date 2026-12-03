@@ -6,8 +6,8 @@ La bibliothèque accompagne le cursus. Une référence recensée n'est pas néce
 
 | Catalogue | Contenu |
 |---|---|
-| [REFERENCES.md](REFERENCES.md) | Bibliographie des cours 01.01 et 01.02, sources institutionnelles et passages à consulter |
-| [LEGAL.md](LEGAL.md) | Points d'entrée officiels du futur enseignement juridique français et européen |
+| [REFERENCES.md](REFERENCES.md) | Bibliographie des cours, sources institutionnelles et passages à consulter |
+| [LEGAL.md](LEGAL.md) | Référentiel juridique : articles, titres explicites, catégories et liens officiels |
 | [PRACTICE.md](PRACTICE.md) | Ressources d'entraînement et règles des CTF |
 
 ## Règles documentaires
