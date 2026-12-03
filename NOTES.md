@@ -6,7 +6,7 @@
 
 ## 01 / Bulletin de notes
 
-**Période :** décembre 2026 – avril 2027 · **Dernière mise à jour :** 3 décembre 2026
+**Période :** décembre 2026 – mai 2027 · **Dernière mise à jour :** 3 décembre 2026
 
 | Indicateur | Résultat |
 |---|---:|
@@ -16,7 +16,9 @@
 | Dernière note | 17 / 20 |
 | Évolution depuis la première note | +5 points |
 | Seuil de validation | 14 / 20 |
-| Leçons validées | 2 / 114 |
+| Leçons validées | 2 / 144 |
+
+La V1.2 élargit le nombre d’unités prévues, sans modifier les cinq notes, la moyenne ou les validations acquises.
 
 ## 02 / Évolution des résultats
 

@@ -12,6 +12,10 @@ Les plateformes et challenges sont sélectionnés en fonction des compétences d
 
 Les résultats et write-ups ne sont ajoutés qu'après réalisation effective et contrôle de leur caractère publiable. Les ressources futures seront recensées au fil du cursus.
 
+## Objectif V1.2
+
+30 CTF planifiés : deux par semaine S01–S08, puis un par semaine S09–S22. Les trois semaines SOCMINT comportent des CTF adaptés, sans remplacer les exercices et l’investigation de fin de bloc. S23–S24 ne comportent pas de quota obligatoire. Les défis libres sont suivis séparément ; les objectifs ne sont pas des validations.
+
 ## Entraînement libre — 2026-12-02
 
 **Bellingcat : 6 challenges débutants résolus sur 6 affichés.**

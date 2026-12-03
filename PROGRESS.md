@@ -1,6 +1,6 @@
 # Progression
 
-Deux leçons validées à ce jour (01.02 et 01.04). Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
+Deux leçons validées à ce jour (01.02 et 01.04), sur 144 unités prévues en V1.2. Les unités non commencées à partir de S05 sont réorganisées selon la migration décrite dans [ROADMAP.md](ROADMAP.md). Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
 
 | Leçon | État | Note | Autonomie |
 |---|---|---|---|
@@ -118,3 +118,33 @@ Deux leçons validées à ce jour (01.02 et 01.04). Les notes ne sont ajoutées 
 | 19.04 | À faire | — | — |
 | 19.05 | À faire | — | — |
 | 19.06 | À faire | — | — |
+| 20.01 | À faire | — | — |
+| 20.02 | À faire | — | — |
+| 20.03 | À faire | — | — |
+| 20.04 | À faire | — | — |
+| 20.05 | À faire | — | — |
+| 20.06 | À faire | — | — |
+| 21.01 | À faire | — | — |
+| 21.02 | À faire | — | — |
+| 21.03 | À faire | — | — |
+| 21.04 | À faire | — | — |
+| 21.05 | À faire | — | — |
+| 21.06 | À faire | — | — |
+| 22.01 | À faire | — | — |
+| 22.02 | À faire | — | — |
+| 22.03 | À faire | — | — |
+| 22.04 | À faire | — | — |
+| 22.05 | À faire | — | — |
+| 22.06 | À faire | — | — |
+| 23.01 | À faire | — | — |
+| 23.02 | À faire | — | — |
+| 23.03 | À faire | — | — |
+| 23.04 | À faire | — | — |
+| 23.05 | À faire | — | — |
+| 23.06 | À faire | — | — |
+| 24.01 | À faire | — | — |
+| 24.02 | À faire | — | — |
+| 24.03 | À faire | — | — |
+| 24.04 | À faire | — | — |
+| 24.05 | À faire | — | — |
+| 24.06 | À faire | — | — |

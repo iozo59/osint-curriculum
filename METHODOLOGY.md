@@ -15,9 +15,9 @@ Chaque exercice précise objectif, périmètre, outils autorisés et livrable. P
 | Autonomie | 2 |
 | Droit et éthique | 2 |
 
-Validation à 14/20. En dessous de 10 : reprise du cours ; 10–13 : exercices complémentaires. Un manquement éthique peut invalider un exercice. Examens aux semaines 4, 9, 13, 17 et 19.
+Validation à 14/20. En dessous de 10 : reprise du cours ; 10–13 : exercices complémentaires. Un manquement éthique peut invalider un exercice. Examens aux semaines 4, 13, 18, 22 et 24.
 
-Objectifs indicatifs : 60 exercices, 25 CTF, 5 examens, 3 rapports publiables. Priorité à la qualité.
+Objectifs indicatifs : 60+ exercices, 30 CTF, 5 examens de phase, 5 rapports de référence publiables si autorisés. Priorité à la qualité.
 
 ## Publication et documentation
 

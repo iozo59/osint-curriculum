@@ -26,10 +26,10 @@ Barèmes spécifiques et corrections : [M01](../exercises/S01/01.02/CORRECTION.m
 | Examen | Semaine | Compétences prévues | État |
 |---|---|---|---|
 | E01 | S04 | Méthodologie, droit et investigation documentaire | Prévu |
-| E02 | S09 | Investigation technique multi-sources | Prévu |
-| E03 | S13 | Investigation multidisciplinaire | Prévu |
-| E04 | S17 | Vérification d'une allégation et publication responsable | Prévu |
-| E05 | S19 | Investigation finale et soutenance autonome | Prévu |
+| E02 | S13 | Investigation technique multi-sources, données, archives et SOCMINT ou infrastructure | Prévu |
+| E03 | S18 | Investigation multidisciplinaire, visuelle et temporelle | Prévu |
+| E04 | S22 | Vérification d'une allégation et publication responsable | Prévu |
+| E05 | S24 | Investigation finale et soutenance autonome | Prévu |
 
 Les sujets seront communiqués au moment de l'évaluation. Les outils autorisés, le périmètre, le barème et les modalités d'assistance seront définis avant l'épreuve.
 

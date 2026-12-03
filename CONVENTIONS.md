@@ -61,7 +61,7 @@ Utiliser les index de dossiers et les liens relatifs. Éviter la duplication inu
 | Évaluation | Numéro chronologique sur trois chiffres | 001, 002 |
 | Examen de phase | E + deux chiffres | E01 à E05 |
 
-Les identifiants de la bibliographie (F01, M01, D01, etc.) sont propres à ce catalogue. Un identifiant de leçon déjà utilisé n'est pas réattribué silencieusement : une réorganisation explique sa migration. Privilégier des noms de fichiers explicites, sans espaces ni accents, en respectant les chemins existants. Ne pas renommer les originaux après coup.
+Les identifiants de la bibliographie (F01, M01, D01, etc.) sont propres à ce catalogue. Un identifiant de leçon déjà utilisé n'est pas réattribué silencieusement : une réorganisation explique sa migration. Toute révision de la roadmap conserve les acquis, met à jour la progression, les objectifs, les dates d’examen et la présentation du dépôt, et documente les changements d’identifiants des unités non commencées. Privilégier des noms de fichiers explicites, sans espaces ni accents, en respectant les chemins existants. Ne pas renommer les originaux après coup.
 
 ## 04 / Rédaction Markdown
 

@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="IOZO OSINT Curriculum — 19 weeks, 114 lessons, 25+ planned CTFs, 5 assessments" width="100%">
+<img src="assets/banner.svg" alt="IOZO OSINT Curriculum — 24 weeks, 144 lessons, 30 planned CTFs, 5 phase assessments" width="100%">
 
 **RESEARCH · VERIFY · ANALYZE · DOCUMENT**
 
 [Programme](ROADMAP.md) · [Progression](PROGRESS.md) · [Carnet de notes](NOTES.md) · [Journal](JOURNAL.md) · [Méthodologie](METHODOLOGY.md) · [Éthique](ETHICS.md) · [Droit](resources/LEGAL.md) · [Conventions](CONVENTIONS.md) · [Licence](LICENSE)
 
-`V1.1` · `DEC 2026 — APR 2027` · `FORMATION EN COURS`
+`V1.2` · `DEC 2026 — MAY 2027` · `FORMATION EN COURS`
 
 </div>
 
@@ -33,13 +33,13 @@ Cursus autodidacte structuré de renseignement en sources ouvertes et d’invest
 
 | Phase | Domaine | Période |
 | :---: | --- | --- |
-| **01** | Fondamentaux, méthodologie et OPSEC | Décembre |
-| **02** | Investigation technique et sources numériques | Déc. — Jan. |
-| **03** | IMINT, GEOINT et analyse | Février |
-| **04** | Techniques avancées et spécialisations | Mars |
-| **05** | Investigations réelles et examen final | Mars — Avril |
+| **01** | Fondamentaux, méthodologie et droit | Décembre 2026 |
+| **02** | OPSEC, données, infrastructures, SOCMINT et sources numériques | Déc. 2026 — Fév. 2027 |
+| **03** | IMINT, GEOINT, chronolocalisation, transports et analyse | Mars — début avr. 2027 |
+| **04** | Organisations, fraude, CTI, désinformation et veille | Avr. — début mai 2027 |
+| **05** | Investigations réelles, examen final et professionnalisation | Mai 2027 |
 
-→ [Consulter les 114 micro-leçons](ROADMAP.md)
+→ [Consulter les 144 micro-leçons](ROADMAP.md)
 
 ## 03 / Learning by doing
 
@@ -47,11 +47,13 @@ Cursus autodidacte structuré de renseignement en sources ouvertes et d’invest
 
 | Objectifs pédagogiques | Cible |
 | --- | ---: |
-| Micro-leçons | 114 |
+| Semaines d’enseignement | 24 |
+| Volume indicatif (pauses comprises) | 480 h |
+| Micro-leçons | 144 |
 | Exercices pratiques | 60+ |
-| Challenges CTF | 25+ |
+| Challenges CTF | 30 |
 | Examens | 5 |
-| Rapports publiables | 3 |
+| Rapports de référence publiables si autorisés | 5 |
 
 Ces chiffres sont des objectifs, pas des résultats acquis. Les validations effectives figurent dans [PROGRESS.md](PROGRESS.md).
 
@@ -74,7 +76,7 @@ Ces chiffres sont des objectifs, pas des résultats acquis. Les validations effe
 
 ## 05 / Investigation lab
 
-Un environnement web personnel d’investigation est développé progressivement dans le laboratoire Oz. Les techniques sont étudiées et testées manuellement avant leur intégration.
+Un environnement web personnel d’investigation, [IOZO Workbench](https://github.com/iozo59/osint-workbench), est développé progressivement dans le laboratoire Oz. Les techniques sont étudiées et testées manuellement avant leur intégration.
 
 ## 06 / Research principles
 

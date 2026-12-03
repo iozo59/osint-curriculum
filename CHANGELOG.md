@@ -1,5 +1,12 @@
 # Historique
 
+## V1.2 — 2026-12-03
+
+- Réaudit du cursus accepté : passage de 19 à 24 semaines, de 114 à 144 unités et cible de fin au 22 mai 2027.
+- Ajout des semaines OPSEC et exploitation des données, extension du SOCMINT à trois semaines, transport et environnement ; enrichissement des sources spécialisées, de l’audio et des applications CTI.
+- Cibles indicatives : 60+ exercices, 30 CTF, cinq examens de phase et cinq rapports de référence publiables si autorisés.
+- Calendrier, migration des unités futures, progression, bulletin, index, conventions, bannière et journal synchronisés. Les semaines 01–04, exercices, cinq notes et validations acquises sont inchangés.
+
 ## 2026-12-03 — Référentiel juridique
 
 - Transformation de resources/LEGAL.md en catalogue évolutif des articles de droit étudiés, classés par domaine.

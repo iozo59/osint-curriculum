@@ -2,7 +2,7 @@
 
 > Comprendre → pratiquer → vérifier → documenter.
 
-[Accueil](../README.md) · [Programme V1.1](../ROADMAP.md) · [Ressources](../resources/) · [Exercices](../exercises/) · [Glossaire](../glossary/) · [Évaluations](../assessments/)
+[Accueil](../README.md) · [Programme V1.2](../ROADMAP.md) · [Ressources](../resources/) · [Exercices](../exercises/) · [Glossaire](../glossary/) · [Évaluations](../assessments/)
 
 ## S01 — Apprendre à cadrer une recherche
 
@@ -21,6 +21,6 @@
 |---|---|---|
 | [AT001 — Découverte d’ExifTool](S01/AT001.md) | Métadonnées | Expérimentation réalisée, non notée |
 
-Les autres semaines seront documentées progressivement, conformément au [programme](../ROADMAP.md).
+Les autres semaines seront documentées progressivement, conformément aux 144 unités du [programme V1.2](../ROADMAP.md). S09–S11 sont consacrées au SOCMINT ; aucun cours non encore présenté n’est déclaré acquis.
 
 Chaque fiche distingue les objectifs, la théorie, les exemples pédagogiques, la pratique et les références. Les réponses et corrections sont séparées des supports de cours. Les supports sont préparés avec l'assistance de ChatGPT ; ils ne constituent pas des productions autonomes de l'apprenant ni une qualification officielle.
