@@ -97,6 +97,8 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 - Création du [catalogue des outils](resources/TOOLS.md).
 - Audit et préparation locale de [IOZO Workbench](https://github.com/iozo59/osint-workbench), dépôt logiciel distinct : import contrôlé de l’application Enquêtes, documentation et premiers tests (13/13 réussis), cycle gocryptfs sur données fictives réussi. Aucun coffre réel ni certificat privé importé ; application installée inchangée. Travail assisté, non noté ; le module ExifTool reste à développer.
 - IOZO Workbench : durcissement du serveur local, limitation des connexions et opérations simultanées, vérificateur de signature Mozilla autonome. 23 tests réussis, nouveau paquet portable construit et autocontrôle réussi avec données jetables. Validation graphique et audit de release encore à faire ; aucune nouvelle validation pédagogique ni modification du service installé.
+- IOZO Workbench : ajout d’un mode de démonstration graphique avec coffres simulés et profil Firefox temporaire ; 26/26 tests réussis, autocontrôle portable réussi et fenêtre Coffres ouverte. Validation manuelle des interactions à confirmer. Travail de développement assisté, non noté.
+- Retour utilisateur : formulaire Firefox refusé (403). Reproduction dans un navigateur temporaire : Origin null avec la politique no-referrer. Correction par same-origin, sans désactivation du contrôle d’origine ni du CSRF. 27/27 tests réussis, test de régression dans Firefox réussi (ouverture, fermeture, création simulées et Wiki), paquet reconstruit et autocontrôle réussi. Validation visuelle manuelle à confirmer.
 
 #### Bilan intermédiaire
 
