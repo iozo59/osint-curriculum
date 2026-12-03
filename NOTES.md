@@ -10,19 +10,19 @@
 
 | Indicateur | Résultat |
 |---|---:|
-| Évaluations notées | 5 |
+| Évaluations notées | 6 |
 | Moyenne arithmétique | **14,2 / 20** |
 | Meilleure note | 17 / 20 |
-| Dernière note | 17 / 20 |
-| Évolution depuis la première note | +5 points |
+| Dernière note | 14 / 20 |
+| Évolution depuis la première note | +2 points |
 | Seuil de validation | 14 / 20 |
-| Leçons validées | 2 / 144 |
+| Leçons validées | 3 / 144 |
 
-La V1.2 élargit le nombre d’unités prévues, sans modifier les cinq notes, la moyenne ou les validations acquises.
+La V1.2 a élargi le nombre d’unités prévues sans modifier les acquis antérieurs. Après l’évaluation 006, la moyenne exacte est 85/6, soit 14,2/20 après arrondi à une décimale.
 
 ## 02 / Évolution des résultats
 
-![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20 ; seuil de validation 14/20](assets/grades.svg)
+![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20, 14/20 ; seuil de validation 14/20](assets/grades.svg)
 
 Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
 
@@ -35,6 +35,7 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 | 003 | 2026-12-02 | [01.02 / M01 — Cadrage](exercises/S01/01.02/) | Méthodologie | 17 | Validée |
 | 004 | 2026-12-02 | [01.03 / M02 — Décomposition](exercises/S01/01.03/) | Méthodologie | 12 | À consolider |
 | 005 | 2026-12-03 | [01.04 / D01 — Introduction au droit](exercises/S01/01.04/) | Droit | 17 | Validée |
+| 006 | 2026-12-03 | [01.05 / M03 — Plan de recherche](exercises/S01/01.05/) | Méthodologie | 14 | Validée |
 
 ### Barème des diagnostics 001 et 002
 
@@ -84,6 +85,17 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 | D — Droit d'auteur | 5 | 4 |
 | **Total** | **20** | **17** |
 
+### Barème spécifique M03 — 006
+
+| Critère | Maximum | 006 |
+|---|---:|---:|
+| Identification des besoins | 4 | 3 |
+| Pertinence des sources | 5 | 5 |
+| Actions et priorisation | 5 | 4 |
+| Stratégie alternative | 4 | 2 |
+| Critères d'arrêt | 2 | 0 |
+| **Total** | **20** | **14** |
+
 ## 04 / Appréciation pédagogique
 
 **Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
@@ -97,6 +109,8 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 **Bilan M02 (2 décembre) :** les idées principales et deux ambiguïtés ont été identifiées. À consolider : couverture de chaque affirmation dans la matrice, définition des termes et critères de verdict. Exercice inédit ciblé à prévoir ; aucune nouvelle validation.
 
 **Bilan D01 (3 décembre) :** quatre décisions juridiques pertinentes. À consolider : précision des références légales (323-1 et non 223-1), distinction entre annonce et ouverture réelle, vérification des droits de publication. Deuxième leçon validée.
+
+**Bilan M03 (3 décembre) :** sélection pertinente des sources, ordre cohérent et réévaluation envisagée. À consolider : preuve de réalisation, dénombrement exhaustif, pistes alternatives et critères d'arrêt. Troisième leçon validée, au seuil de 14/20. Autonomie supposée, non vérifiée indépendamment.
 
 ## 05 / Règles de suivi
 

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
 <title id="title">Évolution des notes</title>
-<desc id="desc">Cinq évaluations : 12, 13, 17, 12 et 17 sur 20. Seuil de validation 14 sur 20.</desc>
+<desc id="desc">Six évaluations : 12, 13, 17, 12, 17 et 14 sur 20. Seuil de validation 14 sur 20.</desc>
 <rect width="900" height="420" rx="18" fill="#181825"/>
 <g font-family="sans-serif">
 <text x="34" y="34" fill="#b4befe" font-size="12" font-weight="bold" letter-spacing="3">IOZO / LEARNING LAB</text>
 <text x="34" y="65" fill="#cdd6f4" font-size="24" font-weight="bold">Évolution des notes</text>
-<text x="866" y="34" text-anchor="end" fill="#a6adc8" font-size="13">03.12.2026 · 5 évaluations</text>
+<text x="866" y="34" text-anchor="end" fill="#a6adc8" font-size="13">03.12.2026 · 6 évaluations</text>
 <rect x="34" y="86" width="832" height="296" rx="10" fill="#1e1e2e"/>
 <g stroke="#45475a" stroke-width="1">
 <path d="M92 106H840M92 162H840M92 218H840M92 274H840M92 330H840"/>
@@ -16,9 +16,9 @@
 <path d="M92 106V330H840" fill="none" stroke="#6c7086" stroke-width="1.2"/>
 <path d="M92 173.2H840" fill="none" stroke="#f9e2af" stroke-width="1.8" stroke-dasharray="7 6"/>
 <text x="828" y="164" text-anchor="end" fill="#f9e2af" font-size="12">Seuil : 14/20</text>
-<path d="M155 195.6L310 184.4L465 139.6L620 195.6L775 139.6" fill="none" stroke="#b4befe" stroke-width="3.5" stroke-linecap="round"/>
-<g fill="#b4befe" stroke="#1e1e2e" stroke-width="3"><circle cx="155" cy="195.6" r="7"/><circle cx="310" cy="184.4" r="7"/><circle cx="465" cy="139.6" r="7"/><circle cx="620" cy="195.6" r="7"/><circle cx="775" cy="139.6" r="7"/></g>
-<g fill="#cdd6f4" font-size="18" font-weight="bold" text-anchor="middle"><text x="155" y="225">12/20</text><text x="310" y="215">13/20</text><text x="465" y="126">17/20</text><text x="620" y="225">12/20</text><text x="775" y="126">17/20</text></g>
-<g fill="#a6adc8" font-size="13" text-anchor="middle"><text x="155" y="354">001 · 01.01</text><text x="310" y="354">002 · 01.01-B</text><text x="465" y="354">003 · 01.02</text><text x="620" y="354">004 · 01.03</text><text x="775" y="354">005 · 01.04</text></g>
-<g font-size="12" fill="#a6adc8"><circle cx="42" cy="402" r="4" fill="#b4befe"/><text x="54" y="406">Note obtenue</text><text x="866" y="406" text-anchor="end">Moyenne : 14,2/20 · Évolution : +5 points</text></g>
+<path d="M155 195.6L279 184.4L403 139.6L527 195.6L651 139.6L775 173.2" fill="none" stroke="#b4befe" stroke-width="3.5" stroke-linecap="round"/>
+<g fill="#b4befe" stroke="#1e1e2e" stroke-width="3"><circle cx="155" cy="195.6" r="7"/><circle cx="279" cy="184.4" r="7"/><circle cx="403" cy="139.6" r="7"/><circle cx="527" cy="195.6" r="7"/><circle cx="651" cy="139.6" r="7"/><circle cx="775" cy="173.2" r="7"/></g>
+<g fill="#cdd6f4" font-size="18" font-weight="bold" text-anchor="middle"><text x="155" y="225.6">12/20</text><text x="279" y="214.4">13/20</text><text x="403" y="125.6">17/20</text><text x="527" y="225.6">12/20</text><text x="651" y="125.6">17/20</text><text x="775" y="203.2">14/20</text></g>
+<g fill="#a6adc8" font-size="13" text-anchor="middle"><text x="155" y="354">001 · 01.01</text><text x="279" y="354">002 · 01.01-B</text><text x="403" y="354">003 · 01.02</text><text x="527" y="354">004 · 01.03</text><text x="651" y="354">005 · 01.04</text><text x="775" y="354">006 · 01.05</text></g>
+<g font-size="12" fill="#a6adc8"><circle cx="42" cy="402" r="4" fill="#b4befe"/><text x="54" y="406">Note obtenue</text><text x="866" y="406" text-anchor="end">Moyenne : 14,2/20 · Évolution : +2 points</text></g>
 </g></svg>

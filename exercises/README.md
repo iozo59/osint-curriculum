@@ -13,5 +13,6 @@ Les exercices publiés retracent les tentatives réelles de l'apprenant. Les ré
 | [01.02](S01/01.02/) | Méthodologie M01 — Cadrage | 17/20 | Validée |
 | [01.03](S01/01.03/) | Méthodologie M02 — Décomposition | 12/20 | À consolider |
 | [01.04](S01/01.04/) | Droit D01 — Situations juridiques | 17/20 | Validée |
+| [01.05](S01/01.05/) | Méthodologie M03 — Plan de recherche | 14/20 | Validée |
 
 Seuil de validation : 14/20. Les deux premières tentatives ont précédé l'enseignement détaillé de la méthodologie. Elles ne constituent pas une validation de la leçon.

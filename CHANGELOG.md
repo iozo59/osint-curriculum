@@ -1,5 +1,10 @@
 # Historique
 
+## 2026-12-03 — Leçon M03
+
+- Ajout du cours 01.05, de l’énoncé, de la réponse originale et de la correction (évaluation 006 : 14/20).
+- Glossaire, référence M05, carnet de notes, graphique, progression et journal mis à jour.
+
 ## V1.2 — 2026-12-03
 
 - Réaudit du cursus accepté : passage de 19 à 24 semaines, de 114 à 144 unités et cible de fin au 22 mai 2027.

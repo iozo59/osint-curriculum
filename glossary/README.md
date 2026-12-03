@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · [Cours](../modules/) · [Références](../resources/REFERENCES.md)
 
-Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
+Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.05 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
 
 | Français / terme | Anglais | Définition de travail | Leçon |
 |---|---|---|---|
@@ -39,6 +39,11 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04 et les 
 | Neutralité | Impartiality | Démarche qui ne présuppose pas le résultat et considère aussi les éléments contradictoires. | 01.02 |
 | Objectif | Objective | Résultat que la démarche cherche à établir ou à fournir. | 01.02 |
 | OSINT | Open Source Intelligence | Renseignement élaboré à partir d'informations de sources ouvertes pour satisfaire un besoin défini. | 01.01 |
+| Plan de recherche | Research plan | Organisation des besoins, pistes, sources, actions, priorités et conditions de réévaluation avant collecte. | 01.05 |
+| Piste de recherche | Line of enquiry | Action ou source potentielle à explorer pour répondre à un besoin d’information. | 01.05 |
+| Priorisation | Prioritisation | Ordonnancement motivé des pistes selon pertinence, qualité potentielle, accessibilité, coût et urgence. | 01.05 |
+| Réévaluation | Reassessment | Réexamen des résultats, des lacunes et des hypothèses pour adapter la recherche. | 01.05 |
+| Exhaustivité | Completeness | Couverture suffisante d’un ensemble défini pour justifier une affirmation portant sur son nombre total. | 01.05 |
 | Périmètre | Scope | Limites de l'investigation : sujet, période, territoire, sources et activités autorisées. | 01.02 |
 | Pertinence | Relevance | Lien entre un élément et la question étudiée. | 01.02 |
 | Présupposé | Presupposition | Proposition implicitement supposée par une formulation. | 01.03 |

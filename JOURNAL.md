@@ -103,14 +103,15 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 - IOZO Workbench : refonte fonctionnelle demandée par l’apprenant. Séparation entre coffres, enquêtes et workspace ; création de répertoires d’enquête dans le montage chiffré, accès aux outils contrôlé côté serveur et révoqué à la sortie. Présentation latérale Mocha/Lavender. 44/44 tests réussis, parcours Firefox réussi et persistance d’une enquête après verrouillage et réouverture d’un coffre gocryptfs jetable vérifiée. Documentation et conventions actualisées ; application installée et données réelles non modifiées. Travail de développement assisté, non noté.
 - Clarification du parcours par l’apprenant : un coffre correspond à une enquête. Suppression de la création imbriquée et de l’écran intermédiaire ; déverrouillage ouvrant directement le workspace. Sortie vers les coffres avec révocation des outils, reprise et verrouillage distincts. 45 tests réussis, parcours Firefox et autocontrôle portable sur coffre jetable réussis. Aucun contenu préexistant migré ou supprimé. Travail assisté, non noté.
 - Réaudit de la roadmap à la demande de l’apprenant, notamment sur la couverture des réseaux sociaux ; adoption de la V1.2 (24 semaines, 144 unités, 30 CTF indicatifs, cinq examens de phase et cinq rapports de référence). SOCMINT sur trois semaines, OPSEC, exploitation des données, transports, environnement et sources spécialisées renforcés. S01–S04 conservées à l’identique ; aucune nouvelle note ni validation.
+- [Cours M03 — Construire un plan de recherche](modules/S01/01.05.md), puis [exercice 01.05](exercises/S01/01.05/) sur Val-des-Pins, scénario entièrement fictif : plan dicté sans recherche demandée, 14/20, leçon validée au seuil. Sources et priorités pertinentes ; stratégie alternative et critères d’arrêt à renforcer. Autonomie supposée, non vérifiée.
 
 #### Bilan intermédiaire
 
-**Résultats :** 5 évaluations, moyenne de 14,2/20, 2 leçons validées sur 144 (114 unités avant l’adoption de la V1.2). La précision des articles reste à travailler ; les quatre décisions juridiques sont pertinentes.
+**Résultats :** 6 évaluations, moyenne de 14,2/20 (85/6, arrondi), 3 leçons validées sur 144. Deux leçons restent en consolidation (01.01 et 01.03). La précision des références juridiques et les conditions d’arrêt restent à travailler.
 
 #### Suite prévue
 
-Analyse complémentaire des cinq balises communiquées : distinction entre les indices EXIF/XMP de traitement sous Windows avec Lightroom et les caractéristiques d’un profil ICC. Les métadonnées concordantes ne sont pas nécessairement indépendantes ; fichier et authenticité non vérifiés. Poursuivre la formation avec M03 — construire un plan de recherche. Tester manuellement l’interface Métadonnées et poursuivre la validation de Workbench lors d’une séance distincte.
+Analyse complémentaire des cinq balises communiquées : distinction entre les indices EXIF/XMP de traitement sous Windows avec Lightroom et les caractéristiques d’un profil ICC. Les métadonnées concordantes ne sont pas nécessairement indépendantes ; fichier et authenticité non vérifiés. Prochaine leçon : 01.06 / R01 — Trouver une information et un document officiel ; réinvestir les critères d’arrêt et la stratégie alternative. Tester manuellement l’interface Métadonnées et poursuivre la validation de Workbench lors d’une séance distincte.
 
 ---
 

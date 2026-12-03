@@ -82,6 +82,16 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - Passages : « Universal Statements » et « Counterexamples to Universal Statements ».
 - Portée : manuel d'introduction à la logique ; application pédagogique à l'OSINT, non norme d'investigation.
 
+## M05 — Planification et évaluation itérative
+
+- Organisme : College of Policing.
+- Document : [Investigation process](https://www.college.police.uk/app/investigation/investigation-process).
+- Première publication : 23 octobre 2013 ; mise à jour indiquée par l'extrait indexé : 8 octobre 2026.
+- Consultation : 3 décembre 2026, extraits indexés des sections « Identifying and gathering material » et « Investigative evaluation » ; ouverture directe indisponible, pas de contrôle intégral de la page.
+- Passages : liste des actions recommandées (plan d'investigation, identification et examen des éléments, enregistrement et évaluation de l'avancement) et réévaluation de la pertinence, de la fiabilité et des pistes.
+- Portée : guide de pratique policière britannique. Seuls les principes méthodologiques de planification et d'évaluation sont adaptés au cursus OSINT civil, sans transposer les pouvoirs de police. Les cinq critères de priorité et les exemples du cours sont des synthèses pédagogiques.
+- Application : [01.05 — M03](../modules/S01/01.05.md).
+
 ## D01 — Réutilisation des données publiées en ligne
 
 - Organisme : CNIL.

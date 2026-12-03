@@ -12,7 +12,7 @@
 | [01.02 — M01 : Comprendre et délimiter une problématique](S01/01.02.md) | Méthodologie | Validée — 17/20 |
 | [01.03 — M02 : Décomposer une affirmation](S01/01.03.md) | Méthodologie | En consolidation — 12/20 |
 | [01.04 — D01 : Introduction au droit](S01/01.04.md) | Droit | Validée — 17/20 |
-| 01.05 — M03 : Construire un plan de recherche | Méthodologie | Prévue |
+| [01.05 — M03 : Construire un plan de recherche](S01/01.05.md) | Méthodologie | Validée — 14/20 |
 | 01.06 — R01 : Trouver une information et un document officiel | Recherche | Prévue |
 
 ## Ateliers complémentaires

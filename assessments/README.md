@@ -18,8 +18,9 @@
 | 003 — [M01 : cadrage](../exercises/S01/01.02/) | 2026-12-02 | 17/20 | Validée (autonomie supposée) |
 | 004 — [M02 : décomposition](../exercises/S01/01.03/) | 2026-12-02 | 12/20 | En consolidation |
 | 005 — [D01 : introduction au droit](../exercises/S01/01.04/) | 2026-12-03 | 17/20 | Validée (autonomie supposée) |
+| 006 — [M03 : plan de recherche](../exercises/S01/01.05/) | 2026-12-03 | 14/20 | Validée (autonomie supposée) |
 
-Barèmes spécifiques et corrections : [M01](../exercises/S01/01.02/CORRECTION.md), [M02](../exercises/S01/01.03/CORRECTION.md), [D01](../exercises/S01/01.04/CORRECTION.md).
+Barèmes spécifiques et corrections : [M01](../exercises/S01/01.02/CORRECTION.md), [M02](../exercises/S01/01.03/CORRECTION.md), [D01](../exercises/S01/01.04/CORRECTION.md), [M03](../exercises/S01/01.05/CORRECTION.md).
 
 ## Examens de phase
 
@@ -37,4 +38,4 @@ Les sujets seront communiqués au moment de l'évaluation. Les outils autorisés
 
 Seuil : 14/20. Chaque exercice peut avoir un barème adapté à ses objectifs ; le barème général figure dans METHODOLOGY.md. Une correction guidée ne vaut pas validation autonome. Conserver les tentatives précédentes et distinguer les travaux assistés. Ne pas compter les examens prévus comme réalisés.
 
-**État au 3 décembre 2026 :** 2 évaluations diagnostiques, 3 évaluations de leçon, 0 examen de phase, 2 leçons validées. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).
+**État au 3 décembre 2026 :** 2 évaluations diagnostiques, 4 évaluations de leçon, 0 examen de phase, 3 leçons validées. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).
