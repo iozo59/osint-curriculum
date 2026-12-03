@@ -17,7 +17,7 @@ Les outils sont recensés après découverte pratique. Une expérimentation ne v
 | Atelier | [AT001](../modules/S01/AT001.md) |
 | Limites | Données déclaratives ou modifiables ; groupes et dates à distinguer ; authenticité à corroborer |
 | Confidentialité | Analyse locale, sans transfert externe ; limiter les champs personnels affichés et publiés |
-| Intégration Oz | Module Métadonnées intégré à [IOZO Workbench](https://github.com/iozo59/osint-workbench), 0.2.0-dev : lecture seule, filtres, SHA-256 et export JSON ; application installée non modifiée |
+| Intégration Oz | Module Métadonnées intégré à [IOZO Workbench](https://github.com/iozo59/osint-workbench), 0.2.0-dev : accessible uniquement dans une enquête ouverte d’un coffre déverrouillé ; lecture seule, filtres, SHA-256 et export JSON ; application installée non modifiée |
 
 Commande de lecture : `exiftool -G1 -a -s photo.jpg`.
 
