@@ -9,6 +9,7 @@ La bibliothèque accompagne le cursus. Une référence recensée n'est pas néce
 | [REFERENCES.md](REFERENCES.md) | Bibliographie des cours, sources institutionnelles et passages à consulter |
 | [LEGAL.md](LEGAL.md) | Référentiel juridique : articles, titres explicites, catégories et liens officiels |
 | [PRACTICE.md](PRACTICE.md) | Ressources d'entraînement et règles des CTF |
+| [TOOLS.md](TOOLS.md) | Catalogue des outils étudiés et état des intégrations Oz |
 
 ## Règles documentaires
 

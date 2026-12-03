@@ -93,6 +93,8 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 - [Exercice juridique 01.04](exercises/S01/01.04/) : quatre décisions sur des situations fictives, réponse dictée, 17/20.
 - Création du [référentiel juridique](resources/LEGAL.md) par catégorie, avec identifiants, titres explicites, textes officiels et applications.
 - Mise à jour du bulletin, du glossaire, de la bibliographie et de la progression.
+- [Atelier AT001 — ExifTool](modules/S01/AT001.md) : analyse locale d’une photographie téléchargée ; retour de pratique sur les indices de matériel, de date, de logiciel et d’environnement de traitement. Aucune valeur personnelle publiée ; fichier et balises non vérifiés indépendamment. Activité non notée.
+- Création du [catalogue des outils](resources/TOOLS.md).
 
 #### Bilan intermédiaire
 
@@ -100,7 +102,7 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 
 #### Suite prévue
 
-Atelier de découverte d'un outil OSINT, sans notation, si le temps le permet ; aucune réalisation déclarée à ce stade.
+Analyse complémentaire des cinq balises communiquées : distinction entre les indices EXIF/XMP de traitement sous Windows avec Lightroom et les caractéristiques d’un profil ICC. Les métadonnées concordantes ne sont pas nécessairement indépendantes ; fichier et authenticité non vérifiés. Intégration ExifTool dans Oz à étudier.
 
 ---
 

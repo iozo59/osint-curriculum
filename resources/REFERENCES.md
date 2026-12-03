@@ -97,3 +97,59 @@ Vérification de la page CNIL actualisée le 2026-12-03.
 Les articles étudiés (Code pénal 323-1, Code civil 9, RGPD 4–6, CPI L122-4 et L122-5) sont recensés individuellement dans le [référentiel juridique](LEGAL.md), avec liens officiels, version, date de consultation, application et limites. La référence CNIL D01 de cette bibliographie correspond au document également cité comme D05 lors de la présentation du cours ; ne pas créer de doublon.
 
 Le contrôle du 2026-12-03 a utilisé Légifrance et les reproductions du RGPD publiées par la CNIL. EUR-Lex n'a pas permis la lecture directe. Les références prévues mais non encore étudiées restent séparées dans LEGAL.md.
+
+## T01 — ExifTool : FAQ
+
+- Auteur : Phil Harvey.
+- Document : [ExifTool FAQ](https://exiftool.org/faq.html).
+- Passages : dates et métadonnées modifiables, différences entre dates incorporées et dates de fichier.
+- Consultation : 2026-12-03, extraits indexés ; ouverture directe indisponible lors de la vérification complémentaire.
+
+## T02 — ExifTool : manuel de commande
+
+- Document : [exiftool(1p), manuel Arch Linux](https://man.archlinux.org/man/exiftool.1p.en).
+- Passages : options -G, -a, -s, sélection des balises et -ver.
+- Consultation : 2026-12-03, documentation indexée.
+- Portée : référence de syntaxe ; vérifier la version locale avec exiftool -ver.
+
+## T03 — Paquet Arch Linux
+
+- Document : [perl-image-exiftool](https://archlinux.org/packages/extra/any/perl-image-exiftool/).
+- Référence d'installation indiquée pendant le cours du 2026-12-03. Version installée vérifiée dans Oz : 13.55 ; page du paquet non revérifiée lors du retour de pratique.
+
+## T04 — Balises EXIF
+
+- Auteur : documentation ExifTool.
+- Document : [EXIF Tags](https://exiftool.org/TagNames/EXIF.html).
+- Passages : DateTimeOriginal, CreateDate, OffsetTimeOriginal, LensModel, ImageEditingSoftware.
+- Consultation : 2026-12-03, extraits indexés ; ouverture directe indisponible.
+- Portée : description technique des balises, non preuve de l'exactitude de leurs valeurs.
+
+## T05 — Balises XMP
+
+- Auteur : documentation ExifTool.
+- Document : [XMP Tags](https://exiftool.org/TagNames/XMP.html).
+- Passage : groupes XMP et caractère modifiable des métadonnées. Consulter les définitions de balises pour interpréter les résultats.
+- Consultation : 2026-12-03, extraits indexés ; ouverture directe indisponible.
+
+## T06 — Adobe : XMP Basic
+
+- Document : [XMP Basic namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp/).
+- Passage : CreatorTool (premier outil connu ayant créé la ressource).
+- Consultation : 2026-12-03.
+- Portée : définition de la propriété, non authentification de la valeur.
+
+## T07 — Adobe : événements de traitement
+
+- Document : [ResourceEvent](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp-data-types/resource-event/).
+- Passages : stEvt:action, stEvt:when et stEvt:softwareAgent.
+- Complément : [ExifTool — XMP Tags, groupe XMP-xmpMM](https://exiftool.org/TagNames/XMP.html).
+- Consultation : 2026-12-03.
+- Portée : événements déclarés dans l'historique, non journal d'audit infalsifiable.
+
+## T08 — International Color Consortium : en-tête des profils ICC
+
+- Document : [ICC.1:2022 — Image technology colour management](https://www.color.org/specifications/ICC.1-2022-05.pdf), page imprimée 22, sections 7.2.10 et 7.2.12.
+- Complément : [ExifTool — ICC_Profile Tags](https://exiftool.org/TagNames/ICC_Profile.html).
+- Consultation : 2026-12-03 ; page 22 contrôlée.
+- Portée : la plateforme et le fabricant décrivent le profil colorimétrique ; ne pas les confondre avec l'environnement de traitement effectif.

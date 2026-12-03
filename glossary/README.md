@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · [Cours](../modules/) · [Références](../resources/REFERENCES.md)
 
-Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
+Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
 
 | Français / terme | Anglais | Définition de travail | Leçon |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04, y comp
 | Donnée personnelle | Personal data | Information se rapportant à une personne physique identifiée ou identifiable. | 01.04 |
 | Droit d’auteur | Copyright / authors’ rights | Droits protégeant les œuvres, notamment leur reproduction et leur représentation. | 01.04 |
 | Décomposition d'une affirmation | Claim decomposition | Séparation d'une phrase complexe en propositions vérifiables. | 01.03 |
+| EXIF | Exchangeable Image File Format | Format de métadonnées notamment utilisé par les appareils photo. | AT001 |
 | Fiabilité | Reliability | Appréciation motivée de la confiance accordable à une source ou à un contenu dans un contexte précis. | 01.01 |
 | Hypothèse | Hypothesis | Explication possible qui reste à éprouver. | 01.01 |
 | Indépendance des sources | Source independence | Absence de dépendance pertinente entre les origines de plusieurs éléments censés se corroborer. | 01.01 |
@@ -33,6 +34,7 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04, y comp
 | Licéité du traitement | Lawfulness of processing | Conformité du traitement aux exigences de licéité applicables, notamment la base légale. | 01.04 |
 | Mandat | Mandate / scope of assignment | Cadre de la mission définissant son objectif, son autorisation et ses limites. | 01.02 |
 | Matrice de vérification | Claim verification matrix | Tableau reliant chaque affirmation à des pistes, sources et verdicts. | 01.03 |
+| Métadonnée | Metadata | Information descriptive ou technique associée à un fichier ou son contenu. | AT001 |
 | Minimisation des données | Data minimisation | Limitation de la collecte et du traitement aux données nécessaires à leur finalité. | 01.02 |
 | Neutralité | Impartiality | Démarche qui ne présuppose pas le résultat et considère aussi les éléments contradictoires. | 01.02 |
 | Objectif | Objective | Résultat que la démarche cherche à établir ou à fournir. | 01.02 |
@@ -49,6 +51,8 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.04, y comp
 | Traitement | Processing | Opérations appliquées aux données personnelles, dont collecte, conservation, consultation, analyse et diffusion. | 01.04 |
 | Traçabilité | Traceability | Documentation permettant de retrouver les sources, les étapes et les décisions. | 01.01 |
 | Vie privée | Privacy | Sphère de vie protégée par le droit, notamment l’article 9 du Code civil. | 01.04 |
+| Profil ICC | ICC profile | Description colorimétrique d’un appareil ou espace de couleurs ; ne démontre pas à elle seule le matériel utilisé pour traiter une image. | AT001 |
+| XMP | Extensible Metadata Platform | Format de métadonnées extensible pouvant enregistrer notamment des informations descriptives et de traitement. | AT001 |
 | Vérification | Verification | Examen de la provenance, de la cohérence et de l'exactitude des éléments. | 01.01 |
 
 Sources de référence : [ODNI / F01](../resources/REFERENCES.md#f01--définition-institutionnelle-de-losint), [Protocole de Berkeley / M01](../resources/REFERENCES.md#m01--protocole-de-berkeley), [College of Policing / M02](../resources/REFERENCES.md#m02--impartialité-et-décisions-denquête) et [CNIL / D01](../resources/REFERENCES.md#d01--réutilisation-des-données-publiées-en-ligne). Voir également le [référentiel juridique](../resources/LEGAL.md) pour les définitions légales et leur portée.

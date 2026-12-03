@@ -15,6 +15,12 @@
 | 01.05 — M03 : Construire un plan de recherche | Méthodologie | Prévue |
 | 01.06 — R01 : Trouver une information et un document officiel | Recherche | Prévue |
 
+## Ateliers complémentaires
+
+| Atelier | Domaine | État |
+|---|---|---|
+| [AT001 — Découverte d’ExifTool](S01/AT001.md) | Métadonnées | Expérimentation réalisée, non notée |
+
 Les autres semaines seront documentées progressivement, conformément au [programme](../ROADMAP.md).
 
 Chaque fiche distingue les objectifs, la théorie, les exemples pédagogiques, la pratique et les références. Les réponses et corrections sont séparées des supports de cours. Les supports sont préparés avec l'assistance de ChatGPT ; ils ne constituent pas des productions autonomes de l'apprenant ni une qualification officielle.
