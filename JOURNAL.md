@@ -95,6 +95,7 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 - Mise à jour du bulletin, du glossaire, de la bibliographie et de la progression.
 - [Atelier AT001 — ExifTool](modules/S01/AT001.md) : analyse locale d’une photographie téléchargée ; retour de pratique sur les indices de matériel, de date, de logiciel et d’environnement de traitement. Aucune valeur personnelle publiée ; fichier et balises non vérifiés indépendamment. Activité non notée.
 - Création du [catalogue des outils](resources/TOOLS.md).
+- Audit et préparation locale de [IOZO Workbench](https://github.com/iozo59/osint-workbench), dépôt logiciel distinct : import contrôlé de l’application Enquêtes, documentation et premiers tests (13/13 réussis), cycle gocryptfs sur données fictives réussi. Aucun coffre réel ni certificat privé importé ; application installée inchangée. Travail assisté, non noté ; le module ExifTool reste à développer.
 
 #### Bilan intermédiaire
 
