@@ -18,6 +18,17 @@ Cursus autodidacte structuré de renseignement en sources ouvertes et d’invest
 
 *An independent, structured learning program in open-source intelligence and digital investigations. This portfolio documents actual progress, not an accredited qualification.*
 
+### Périmètre juridique / Legal scope
+
+> [!IMPORTANT]
+> **France et Union européenne.** Les cours de droit, le référentiel juridique et les mises en situation de ce cursus sont fondés sur le droit français et le droit de l'Union européenne, notamment le RGPD.
+>
+> Les méthodes d'investigation peuvent être étudiées par des lecteurs de tous pays, mais les règles juridiques présentées ne sont pas automatiquement transposables à d'autres juridictions (Canada, Québec, Suisse, etc.). Chaque lecteur doit vérifier la législation applicable à sa situation et à ses activités avant toute investigation. Ces contenus pédagogiques ne constituent pas un avis juridique.
+>
+> **France and the European Union.** The legal lessons, reference materials and legal scenarios in this curriculum are based on French and EU law, including the GDPR. Investigation methods may be studied internationally, but the legal rules presented do not automatically apply in other jurisdictions. Readers must check the laws applicable to their own circumstances and activities before conducting investigations. This material is educational and does not constitute legal advice.
+
+[Consulter le référentiel juridique / Legal reference catalog](resources/LEGAL.md)
+
 ## 02 / Roadmap
 
 | Phase | Domaine | Période |
@@ -52,7 +63,7 @@ Ces chiffres sont des objectifs, pas des résultats acquis. Les validations effe
 | [exercises/](exercises/) | Exercices publiables |
 | [assessments/](assessments/) | Évaluations |
 | [resources/](resources/) | Documentation et outils |
-| [Référentiel juridique](resources/LEGAL.md) | Articles de loi classés par catégorie |
+| [Référentiel juridique](resources/LEGAL.md) | Droit français et européen : articles classés par catégorie |
 | [glossary/](glossary/) | Terminologie OSINT |
 | [METHODOLOGY.md](METHODOLOGY.md) | Pédagogie, barème et validation |
 | [ETHICS.md](ETHICS.md) | Charte éthique |
