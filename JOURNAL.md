@@ -113,6 +113,26 @@ Après les exercices de méthodologie, alternance avec des challenges externes e
 
 Analyse complémentaire des cinq balises communiquées : distinction entre les indices EXIF/XMP de traitement sous Windows avec Lightroom et les caractéristiques d’un profil ICC. Les métadonnées concordantes ne sont pas nécessairement indépendantes ; fichier et authenticité non vérifiés. Prochaine leçon : 01.06 / R01 — Trouver une information et un document officiel ; réinvestir les critères d’arrêt et la stratégie alternative. Tester manuellement l’interface Métadonnées et poursuivre la validation de Workbench lors d’une séance distincte.
 
+### 2026-12-04 — Jour 004
+
+**Phase I · Semaine 01 · Recherche documentaire**
+
+**Temps de formation :** non mesuré.
+
+#### Travail réalisé
+
+- [Cours R01 — Trouver une information et un document officiel](modules/S01/01.06.md) : requêtes, sources institutionnelles et dates des textes.
+- [Exercice 01.06](exercises/S01/01.06/) : recherche du décret de création du Parc national de forêts, réponse dictée, 16/20. Les trois dates et la référence du décret sont exactes ; autonomie supposée, non vérifiée indépendamment.
+- Correction : version initiale du Journal officiel, autorité signataire, passage pertinent et justification de l’arrêt. Références officielles contrôlées directement dans les deux versions de Légifrance lors de la reprise de la documentation.
+
+#### Bilan
+
+7 évaluations, moyenne de 14,4/20 (101/7), 4 unités validées sur 144. Les six unités de S01 ont été abordées, dont 01.01 et 01.03 encore en consolidation. La semaine n’est donc pas entièrement validée.
+
+#### Suite prévue
+
+Consolider 01.01 et 01.03, puis poursuivre S02 avec 02.01 / M04 — Journal de recherche : requêtes, résultats négatifs et piste suivante. Réinvestir la citation précise et les critères d’arrêt.
+
 ---
 
 **IOZO — Independent OSINT Learning Portfolio**

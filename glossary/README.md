@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · [Cours](../modules/) · [Références](../resources/REFERENCES.md)
 
-Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.05 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
+Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.06 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
 
 | Français / terme | Anglais | Définition de travail | Leçon |
 |---|---|---|---|
@@ -52,6 +52,13 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.05 et les 
 | Recoupement | Cross-checking / corroboration | Comparaison critique de plusieurs éléments pour confirmer, contredire ou nuancer une information. | 01.01 |
 | Résultats / constatations | Findings | Éléments établis au terme de la recherche et de l'analyse. | 01.01 |
 | Source ouverte | Open source | Source accessible par des moyens licites ouverts au public, éventuellement sous inscription ou abonnement. | 01.01 |
+| Moteur de recherche | Search engine | Service de découverte et d’indexation de documents ; ne remplace pas leur consultation. | 01.06 |
+| Requête | Search query | Ensemble de mots-clés et d’opérateurs transmis à un outil de recherche. | 01.06 |
+| Opérateur de recherche | Search operator | Syntaxe permettant de préciser ou filtrer une requête selon le moteur. | 01.06 |
+| Journal officiel | Official gazette | Publication officielle des textes juridiques concernés. | 01.06 |
+| Version initiale | Original published version | Texte tel que publié initialement. | 01.06 |
+| Version consolidée | Consolidated version | Texte intégrant les modifications applicables à la date sélectionnée. | 01.06 |
+| Entrée en vigueur | Entry into force | Date à partir de laquelle les dispositions concernées prennent effet. | 01.06 |
 | Source primaire | Primary source | Document, observation ou témoignage directement lié au fait étudié. Son statut ne garantit pas sa fiabilité. | 01.01 |
 | Traitement | Processing | Opérations appliquées aux données personnelles, dont collecte, conservation, consultation, analyse et diffusion. | 01.04 |
 | Traçabilité | Traceability | Documentation permettant de retrouver les sources, les étapes et les décisions. | 01.01 |

@@ -1,5 +1,10 @@
 # Historique
 
+## 2026-12-04 — Leçon R01
+
+- Ajout du cours 01.06, de l’énoncé, de la réponse originale et de la correction (évaluation 007 : 16/20).
+- Références R01–R03, glossaire, carnet de notes, graphique, progression et journal synchronisés.
+
 ## 2026-12-03 — Leçon M03
 
 - Ajout du cours 01.05, de l’énoncé, de la réponse originale et de la correction (évaluation 006 : 14/20).

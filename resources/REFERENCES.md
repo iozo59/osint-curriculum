@@ -92,6 +92,24 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - Portée : guide de pratique policière britannique. Seuls les principes méthodologiques de planification et d'évaluation sont adaptés au cursus OSINT civil, sans transposer les pouvoirs de police. Les cinq critères de priorité et les exemples du cours sont des synthèses pédagogiques.
 - Application : [01.05 — M03](../modules/S01/01.05.md).
 
+## R01 — Opérateurs de recherche Google
+
+- Organisme : Google, Aide Recherche Google.
+- Document : [Affiner les recherches Google](https://support.google.com/websearch/answer/2466433?hl=fr).
+- Section « Opérateurs » ; consultation directe le 2026-12-04. Guillemets, site:, exclusion, filetype:, before: et after:. Les deux derniers portent sur les dates de mise à jour des documents selon le moteur, non sur la date d’un événement.
+
+## R02 — Légifrance : versions des textes
+
+- [Cas d’usage](https://www.legifrance.gouv.fr/contenu/menu/cas-d-usage), consultation directe le 2026-12-04 : présentation des fonctions de recherche et de consultation, notamment le cas d’usage n° 1 (recherche par mots-clés).
+- La distinction entre version initiale et consolidée est directement constatée sur le décret de l’exercice (R03).
+
+## R03 — Décret de création du Parc national de forêts
+
+- République française, Premier ministre : décret n° 2019-1132 du 6 novembre 2019, NOR TREL1918199D, JORF n° 0259 du 7 novembre 2019, texte n° 7.
+- [Version initiale](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039333912) ; [version consolidée](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039333912) (URL trouvée par l’apprenant).
+- Consultation directe des deux versions : 2026-12-04. Passages : en-tête, notice (objet et entrée en vigueur), préambule (Conseil d'État entendu), article 1 I, article 32 et bloc des signatures.
+- Portée : établit la création juridique, les dates de signature, publication et entrée en vigueur ; ne démontre pas à lui seul une inauguration physique. Les deux versions sont le même texte, pas deux sources indépendantes.
+
 ## D01 — Réutilisation des données publiées en ligne
 
 - Organisme : CNIL.
