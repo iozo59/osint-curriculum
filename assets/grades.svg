@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
 <title id="title">Évolution des notes</title>
-<desc id="desc">Sept évaluations : 12, 13, 17, 12, 17, 14 et 16 sur 20. Seuil de validation 14 sur 20.</desc>
+<desc id="desc">Huit évaluations : 12, 13, 17, 12, 17, 14, 16 et 14 sur 20. Seuil de validation 14 sur 20.</desc>
 <rect width="900" height="420" rx="18" fill="#181825"/>
 <g font-family="sans-serif">
 <text x="34" y="34" fill="#b4befe" font-size="12" font-weight="bold" letter-spacing="3">IOZO / LEARNING LAB</text>
 <text x="34" y="65" fill="#cdd6f4" font-size="24" font-weight="bold">Évolution des notes</text>
-<text x="866" y="34" text-anchor="end" fill="#a6adc8" font-size="13">04.12.2026 · 7 évaluations</text>
+<text x="866" y="34" text-anchor="end" fill="#a6adc8" font-size="13">05.12.2026 · 8 évaluations</text>
 <rect x="34" y="86" width="832" height="296" rx="10" fill="#1e1e2e"/>
 <g stroke="#45475a" stroke-width="1">
 <path d="M92 106H840M92 162H840M92 218H840M92 274H840M92 330H840"/>
@@ -15,10 +15,10 @@
 </g>
 <path d="M92 106V330H840" fill="none" stroke="#6c7086" stroke-width="1.2"/>
 <path d="M92 173.2H840" fill="none" stroke="#f9e2af" stroke-width="1.8" stroke-dasharray="7 6"/>
-<text x="828" y="164" text-anchor="end" fill="#f9e2af" font-size="12">Seuil : 14/20</text>
-<path d="M155 195.6L258 184.4L362 139.6L465 195.6L568 139.6L672 173.2L775 150.8" fill="none" stroke="#b4befe" stroke-width="3.5" stroke-linecap="round"/>
-<g fill="#b4befe" stroke="#1e1e2e" stroke-width="3"><circle cx="155" cy="195.6" r="7"/><circle cx="258" cy="184.4" r="7"/><circle cx="362" cy="139.6" r="7"/><circle cx="465" cy="195.6" r="7"/><circle cx="568" cy="139.6" r="7"/><circle cx="672" cy="173.2" r="7"/><circle cx="775" cy="150.8" r="7"/></g>
-<g fill="#cdd6f4" font-size="18" font-weight="bold" text-anchor="middle"><text x="155" y="225.6">12/20</text><text x="258" y="214.4">13/20</text><text x="362" y="125.6">17/20</text><text x="465" y="225.6">12/20</text><text x="568" y="125.6">17/20</text><text x="672" y="203.2">14/20</text><text x="775" y="136.8">16/20</text></g>
-<g fill="#a6adc8" font-size="13" text-anchor="middle"><text x="155" y="354">001 · 01.01</text><text x="258" y="354">002 · 01.01-B</text><text x="362" y="354">003 · 01.02</text><text x="465" y="354">004 · 01.03</text><text x="568" y="354">005 · 01.04</text><text x="672" y="354">006 · 01.05</text><text x="775" y="354">007 · 01.06</text></g>
-<g font-size="12" fill="#a6adc8"><circle cx="42" cy="402" r="4" fill="#b4befe"/><text x="54" y="406">Note obtenue</text><text x="866" y="406" text-anchor="end">Moyenne : 14,4/20 · Évolution : +4 points</text></g>
+<text x="98" y="164" text-anchor="start" fill="#f9e2af" font-size="12">Seuil : 14/20</text>
+<path d="M130 195.6L228 184.4L326 139.6L424 195.6L522 139.6L620 173.2L718 150.8L816 173.2" fill="none" stroke="#b4befe" stroke-width="3.5" stroke-linecap="round"/>
+<g fill="#b4befe" stroke="#1e1e2e" stroke-width="3"><circle cx="130" cy="195.6" r="7"/><circle cx="228" cy="184.4" r="7"/><circle cx="326" cy="139.6" r="7"/><circle cx="424" cy="195.6" r="7"/><circle cx="522" cy="139.6" r="7"/><circle cx="620" cy="173.2" r="7"/><circle cx="718" cy="150.8" r="7"/><circle cx="816" cy="173.2" r="7"/></g>
+<g fill="#cdd6f4" font-size="18" font-weight="bold" text-anchor="middle"><text x="130" y="225.6">12/20</text><text x="228" y="214.4">13/20</text><text x="326" y="125.6">17/20</text><text x="424" y="225.6">12/20</text><text x="522" y="125.6">17/20</text><text x="620" y="203.2">14/20</text><text x="718" y="136.8">16/20</text><text x="816" y="203.2">14/20</text></g>
+<g fill="#a6adc8" font-size="13" text-anchor="middle"><text x="130" y="354">001 · 01.01</text><text x="228" y="354">002 · 01.01-B</text><text x="326" y="354">003 · 01.02</text><text x="424" y="354">004 · 01.03</text><text x="522" y="354">005 · 01.04</text><text x="620" y="354">006 · 01.05</text><text x="718" y="354">007 · 01.06</text><text x="816" y="354">008 · 02.01</text></g>
+<g font-size="12" fill="#a6adc8"><circle cx="42" cy="402" r="4" fill="#b4befe"/><text x="54" y="406">Note obtenue</text><text x="866" y="406" text-anchor="end">Moyenne : 14,4/20 · Évolution : +2 points</text></g>
 </g></svg>

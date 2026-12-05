@@ -4,6 +4,22 @@
 
 Les outils sont recensés après découverte pratique. Une expérimentation ne vaut pas validation d'une compétence ni intégration dans Oz.
 
+## Environnement d'investigation
+
+### IOZO Workbench
+
+| Champ | Information |
+|---|---|
+| Dépôt | [iozo59/osint-workbench](https://github.com/iozo59/osint-workbench) |
+| Fonction | Espace d'investigation local, cloisonné par coffre d'enquête |
+| Version | 0.2.0-dev ; pas de release stable annoncée |
+| Disponible en développement | Coffres gocryptfs, tableau de bord après déverrouillage vérifié, ExifTool local isolé |
+| Application de S01 | Cadrage, affirmations, plan de recherche, registre de sources, droit et rapport : chantier proposé |
+| Limites | Données méthodologiques et résultats d'analyse non persistés automatiquement dans le coffre ; sécurité et release à approfondir |
+| Documentation | [Fiche S01](../modules/S01/RECAP.md), [conception méthodologique proposée](https://github.com/iozo59/osint-workbench/blob/main/docs/INVESTIGATION.md), [roadmap logicielle](https://github.com/iozo59/osint-workbench/blob/main/ROADMAP.md) |
+
+La méthode reste manuelle ; aucune collecte, aucun verdict ni aucune validation pédagogique automatique. Le journal de recherche est à concevoir après la leçon M04.
+
 ## Métadonnées et fichiers
 
 ### ExifTool

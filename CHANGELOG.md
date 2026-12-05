@@ -1,5 +1,15 @@
 # Historique
 
+## 2026-12-05 — Leçon M04
+
+- Cours 02.01, énoncé, réponse originale et correction 008 (14/20) ajoutés ; source officielle vérifiée.
+- Modèle de journal, références M06 et R04, glossaire, carnet de notes, graphique, index et progression synchronisés.
+
+## 2026-12-05 — Articulation du cursus et de Workbench
+
+- Ajout à la fiche S01 et au catalogue des outils de la correspondance entre les acquis, les fonctions déjà disponibles et les modules méthodologiques proposés dans Workbench.
+- Aucune nouvelle note ni validation ; les fonctions futures restent identifiées comme prévues.
+
 ## 2026-12-05 — Fiche de révision S01
 
 - Synthèse des six cours de S01, des corrections et de l’atelier AT001 ; aide-mémoire, exemples, références et questions d’auto-révision.

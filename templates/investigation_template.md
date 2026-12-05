@@ -27,6 +27,10 @@
 
 ### Outils utilisés
 
+### Journal de recherche
+
+[Modèle de journal](research_log_template.md) : identifiants J001…, horodatages, actions réelles, résultats, références et décisions. Conserver aussi les recherches infructueuses pertinentes, sans inventer d'action.
+
 ### Requêtes effectuées
 
 ### Informations collectées

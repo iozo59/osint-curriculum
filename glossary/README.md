@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · [Cours](../modules/) · [Références](../resources/REFERENCES.md)
 
-Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.06 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
+Vocabulaire bilingue des notions abordées dans les cours 01.01 à 02.01 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
 
 | Français / terme | Anglais | Définition de travail | Leçon |
 |---|---|---|---|
@@ -55,6 +55,10 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 01.06 et les 
 | Moteur de recherche | Search engine | Service de découverte et d’indexation de documents ; ne remplace pas leur consultation. | 01.06 |
 | Requête | Search query | Ensemble de mots-clés et d’opérateurs transmis à un outil de recherche. | 01.06 |
 | Opérateur de recherche | Search operator | Syntaxe permettant de préciser ou filtrer une requête selon le moteur. | 01.06 |
+| Journal de recherche | Research log | Relevé chronologique des actions de recherche réellement effectuées, résultats et décisions. | 02.01 |
+| Horodatage | Timestamp | Date et heure associées à une action, avec fuseau et précision réellement connus. | 02.01 |
+| Résultat négatif | Negative search result | Absence de résultat pertinent dans le périmètre d’une recherche donnée, sans preuve nécessaire d’inexistence. | 02.01 |
+| Granularité du journal | Log granularity | Niveau de détail choisi pour distinguer les actions pertinentes, leurs observations et décisions. | 02.01 |
 | Journal officiel | Official gazette | Publication officielle des textes juridiques concernés. | 01.06 |
 | Version initiale | Original published version | Texte tel que publié initialement. | 01.06 |
 | Version consolidée | Consolidated version | Texte intégrant les modifications applicables à la date sélectionnée. | 01.06 |

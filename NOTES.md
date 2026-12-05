@@ -6,23 +6,23 @@
 
 ## 01 / Bulletin de notes
 
-**Période :** décembre 2026 – mai 2027 · **Dernière mise à jour :** 4 décembre 2026
+**Période :** décembre 2026 – mai 2027 · **Dernière mise à jour :** 5 décembre 2026
 
 | Indicateur | Résultat |
 |---|---:|
-| Évaluations notées | 7 |
+| Évaluations notées | 8 |
 | Moyenne arithmétique | **14,4 / 20** |
 | Meilleure note | 17 / 20 |
-| Dernière note | 16 / 20 |
-| Évolution depuis la première note | +4 points |
+| Dernière note | 14 / 20 |
+| Évolution depuis la première note | +2 points |
 | Seuil de validation | 14 / 20 |
-| Leçons validées | 4 / 144 |
+| Leçons validées | 5 / 144 |
 
-La V1.2 a élargi le nombre d’unités prévues sans modifier les acquis antérieurs. Après l’évaluation 007, la moyenne exacte est 101/7, soit 14,4/20 après arrondi à une décimale.
+La V1.2 a élargi le nombre d’unités prévues sans modifier les acquis antérieurs. Après l’évaluation 008, la moyenne exacte est 115/8 = 14,375, soit 14,4/20 après arrondi à une décimale.
 
 ## 02 / Évolution des résultats
 
-![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20, 14/20, 16/20 ; seuil de validation 14/20](assets/grades.svg)
+![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20, 14/20, 16/20, 14/20 ; seuil de validation 14/20](assets/grades.svg)
 
 Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
 
@@ -37,6 +37,7 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 | 005 | 2026-12-03 | [01.04 / D01 — Introduction au droit](exercises/S01/01.04/) | Droit | 17 | Validée |
 | 006 | 2026-12-03 | [01.05 / M03 — Plan de recherche](exercises/S01/01.05/) | Méthodologie | 14 | Validée |
 | 007 | 2026-12-04 | [01.06 / R01 — Recherche documentaire](exercises/S01/01.06/) | Recherche | 16 | Validée |
+| 008 | 2026-12-05 | [02.01 / M04 — Journal de recherche](exercises/S02/02.01/) | Méthodologie | 14 | Validée |
 
 ### Barème des diagnostics 001 et 002
 
@@ -108,6 +109,17 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 | Conclusion et critères d'arrêt | 3 | 2 |
 | **Total** | **20** | **16** |
 
+### Barème spécifique M04 — 008
+
+| Critère | Maximum | 008 |
+|---|---:|---:|
+| Structure du journal | 5 | 4 |
+| Traçabilité des actions et requêtes | 5 | 2 |
+| Interprétation des résultats | 4 | 3 |
+| Pertinence et justification des décisions | 4 | 3 |
+| Conclusion et critères d'arrêt | 2 | 2 |
+| **Total** | **20** | **14** |
+
 ## 04 / Appréciation pédagogique
 
 **Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
@@ -125,6 +137,8 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 **Bilan M03 (3 décembre) :** sélection pertinente des sources, ordre cohérent et réévaluation envisagée. À consolider : preuve de réalisation, dénombrement exhaustif, pistes alternatives et critères d'arrêt. Troisième leçon validée, au seuil de 14/20. Autonomie supposée, non vérifiée indépendamment.
 
 **Bilan R01 (4 décembre) :** décret correct, requête ciblée et trois dates exactes. À renforcer : version initiale, attribution du texte, citation précise du passage et critères d’arrêt explicites. Quatrième leçon validée (autonomie supposée, non vérifiée indépendamment).
+
+**Bilan M04 (5 décembre) :** source primaire pertinente et chiffre exact dès la première requête ; les huit champs sont présents. À renforcer : une entrée par action pertinente (une seule consignée, trois demandées), horodatage, référence documentaire complète et distinction observation/décision. Critère d’arrêt correct. Cinquième leçon validée au seuil, autonomie supposée, non vérifiée indépendamment.
 
 ## 05 / Règles de suivi
 

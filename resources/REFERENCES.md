@@ -1,8 +1,8 @@
-# Références documentaires / S01
+# Références documentaires / S01–S02
 
 [Retour aux ressources](README.md) · [Cours 01.01](../modules/S01/01.01.md) · [Cours 01.02](../modules/S01/01.02.md)
 
-Références institutionnelles vérifiées le 1er décembre 2026. Pour les sources sans date explicite, la date de publication reste non déterminée. Les identifiants sont propres à ce catalogue.
+Références contrôlées au fil du cursus ; les dates et modalités de consultation sont indiquées pour chaque entrée. Pour les sources sans date explicite, la date de publication reste non déterminée. Les identifiants sont propres à ce catalogue.
 
 ## F01 — Définition institutionnelle de l'OSINT
 
@@ -92,6 +92,14 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - Portée : guide de pratique policière britannique. Seuls les principes méthodologiques de planification et d'évaluation sont adaptés au cursus OSINT civil, sans transposer les pouvoirs de police. Les cinq critères de priorité et les exemples du cours sont des synthèses pédagogiques.
 - Application : [01.05 — M03](../modules/S01/01.05.md).
 
+## M06 — Documentation du processus d'investigation
+
+- Organisme : Tactical Tech, Exposing the Invisible — The Kit.
+- Document : [What Makes an Investigation](https://kit.exposingtheinvisible.org/en/investigation-concepts.html).
+- Consultation directe : 2026-12-05 ; date de publication non déterminée.
+- Passages : « Without documentation, it didn’t happen », « Tips for thorough documentation », notamment « Record your process » : traçabilité des actions, résultats, dates, outils et tentatives infructueuses, protection du journal.
+- Portée : guide méthodologique ; les huit champs du journal et les exemples sont des adaptations IOZO, pas une norme officielle de chaîne de conservation.
+
 ## R01 — Opérateurs de recherche Google
 
 - Organisme : Google, Aide Recherche Google.
@@ -109,6 +117,14 @@ Références institutionnelles vérifiées le 1er décembre 2026. Pour les sourc
 - [Version initiale](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039333912) ; [version consolidée](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039333912) (URL trouvée par l’apprenant).
 - Consultation directe des deux versions : 2026-12-04. Passages : en-tête, notice (objet et entrée en vigueur), préambule (Conseil d'État entendu), article 1 I, article 32 et bloc des signatures.
 - Portée : établit la création juridique, les dates de signature, publication et entrée en vigueur ; ne démontre pas à lui seul une inauguration physique. Les deux versions sont le même texte, pas deux sources indépendantes.
+
+## R04 — Rapport annuel 2023 de la CNIL
+
+- Organisme : Commission nationale de l'informatique et des libertés (CNIL).
+- Document : [Rapport annuel 2023, 44e rapport](https://www.cnil.fr/sites/default/files/2024-05/cnil_44e_rapport_annuel_2023.pdf).
+- Publication indiquée dans les crédits : avril 2024 ; consultation directe du PDF le 2026-12-05, vérification visuelle de la 13e page PDF (page imprimée 11).
+- Passage : « Les chiffres clés 2023 », rubrique « Informer et protéger » ; 16 433 plaintes reçues, distinctes des 16 551 plaintes rejetées ou closes. Le graphique de la page imprimée 39 reprend le même nombre de plaintes reçues.
+- Portée : source primaire institutionnelle sur le chiffre publié ; les sections d'un même rapport ne sont pas des sources indépendantes.
 
 ## D01 — Réutilisation des données publiées en ligne
 

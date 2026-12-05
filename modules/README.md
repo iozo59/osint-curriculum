@@ -17,6 +17,19 @@
 
 **Révision S01 :** [fiche récapitulative complète — fondamentaux, méthode, droit, recherche et ExifTool](S01/RECAP.md). Quatre unités validées ; 01.01 et 01.03 restent en consolidation.
 
+## S02 — Apprendre à trouver et qualifier les sources
+
+| Leçon | Domaine | État |
+|---|---|---|
+| [02.01 — M04 : Journal de recherche](S02/02.01.md) | Méthodologie | Validée — 14/20 |
+| 02.02 — M05 : Sources primaires, secondaires et tertiaires | Méthodologie | Prévue |
+| 02.03 — M06 : Pertinence, proximité, fiabilité, limites et authenticité | Méthodologie | Prévue |
+| 02.04 — D02 : Vie privée et données personnelles | Droit | Prévue |
+| 02.05 — R02 : Reformuler une requête et varier les moteurs | Recherche | Prévue |
+| 02.06 — R03 : Trouver la source originale | Recherche | Prévue |
+
+**Modèle :** [journal de recherche](../templates/research_log_template.md).
+
 ## Ateliers complémentaires
 
 | Atelier | Domaine | État |

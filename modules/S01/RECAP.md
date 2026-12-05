@@ -344,6 +344,26 @@ Ce schéma synthétise les notions étudiées ; il ne constitue pas une norme of
 
 Utiliser le [modèle de rapport](../../templates/investigation_template.md), proportionné au mandat. Ne pas attribuer un pourcentage arbitraire de fiabilité ; justifier les niveaux de confiance faible, moyen ou élevé.
 
+### Mise en pratique dans IOZO Workbench
+
+[IOZO Workbench](https://github.com/iozo59/osint-workbench) est notre environnement local d'investigation, développé en parallèle du cursus. L'objectif est de traduire les notions étudiées en outils de travail, et non de remplacer la démarche de l'enquêteur.
+
+**État constaté dans la version de développement 0.2.0-dev :** un coffre = une enquête ; tableau de bord accessible après déverrouillage vérifié, navigation limitée au contexte actif, module ExifTool local isolé avec lecture seule, filtres, SHA-256 et export JSON explicite. Les résultats ne sont pas encore enregistrés automatiquement dans le coffre.
+
+| Acquis de S01 | Fonction de Workbench envisagée | État |
+|---|---|---|
+| 01.01 — Besoin en renseignement | Tableau de bord, présentation du dossier | Tableau de bord existant ; champs méthodologiques prévus |
+| 01.02 — Cadrage | Problématique, objectif, périmètre, exclusions, critères d'arrêt | Prévue |
+| 01.03 — Décomposition | Affirmations numérotées, questions, matrice et verdicts manuels | Prévue |
+| 01.04 — Droit | Référentiel FR/UE et contrôles de collecte et de publication | Prévue |
+| 01.05 — Plan | Besoins, pistes, actions, priorités et alternatives | Prévue |
+| 01.06 — Sources | Registre des références, dates, passages et liens aux affirmations | Prévue |
+| AT001 — ExifTool | Analyse des métadonnées | Implémentée en développement |
+
+Le premier chantier proposé est le dossier méthodologique (cadrage, affirmations et plan), puis sources, droit et rapport. Le journal de recherche sera conçu après M04 (02.01). Chaque fonctionnalité devra être validée manuellement et techniquement sur données fictives, sans toucher aux coffres réels ni prétendre valider une compétence par le développement.
+
+Voir la [proposition de conception dans Workbench](https://github.com/iozo59/osint-workbench/blob/main/docs/INVESTIGATION.md), la [feuille de route du logiciel](https://github.com/iozo59/osint-workbench/blob/main/ROADMAP.md) et le [catalogue des outils](../../resources/TOOLS.md). Les documents des deux dépôts sont publiés séparément ; le lien vers la conception nécessite la publication correspondante côté Workbench. Aucune nouvelle fonction n'est annoncée comme disponible.
+
 ## 10 / Pratique et points de révision
 
 ### Retours d'évaluation

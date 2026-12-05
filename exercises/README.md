@@ -16,4 +16,10 @@ Les exercices publiés retracent les tentatives réelles de l'apprenant. Les ré
 | [01.05](S01/01.05/) | Méthodologie M03 — Plan de recherche | 14/20 | Validée |
 | [01.06](S01/01.06/) | Recherche R01 — Décret du Parc national de forêts | 16/20 | Validée |
 
+## S02 — Qualifier les sources
+
+| Exercice | Sujet | Note | État |
+|---|---|---:|---|
+| [02.01](S02/02.01/) | Méthodologie M04 — Journal, rapport annuel de la CNIL | 14/20 | Validée |
+
 Seuil de validation : 14/20. Les deux premières tentatives ont précédé l'enseignement détaillé de la méthodologie. Elles ne constituent pas une validation de la leçon.
