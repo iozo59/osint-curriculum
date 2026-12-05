@@ -21,5 +21,6 @@ Les exercices publiés retracent les tentatives réelles de l'apprenant. Les ré
 | Exercice | Sujet | Note | État |
 |---|---|---:|---|
 | [02.01](S02/02.01/) | Méthodologie M04 — Journal, rapport annuel de la CNIL | 14/20 | Validée |
+| [02.02](S02/02.02/) | Méthodologie M05 — Qualification des sources | 16/20 | Validée |
 
 Seuil de validation : 14/20. Les deux premières tentatives ont précédé l'enseignement détaillé de la méthodologie. Elles ne constituent pas une validation de la leçon.

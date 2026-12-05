@@ -1,6 +1,6 @@
 # Progression
 
-Cinq leçons validées à ce jour (01.02, 01.04, 01.05, 01.06 et 02.01), sur 144 unités prévues en V1.2. Les unités non commencées à partir de S05 sont réorganisées selon la migration décrite dans [ROADMAP.md](ROADMAP.md). Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
+Six leçons validées à ce jour (01.02, 01.04, 01.05, 01.06, 02.01 et 02.02), sur 144 unités prévues en V1.2. Les unités non commencées à partir de S05 sont réorganisées selon la migration décrite dans [ROADMAP.md](ROADMAP.md). Les notes ne sont ajoutées qu’après correction. Voir le [carnet de notes](NOTES.md) pour l’historique des évaluations.
 
 | Leçon | État | Note | Autonomie |
 |---|---|---|---|
@@ -11,7 +11,7 @@ Cinq leçons validées à ce jour (01.02, 01.04, 01.05, 01.06 et 02.01), sur 144
 | 01.05 | Validée | 14/20 | Supposée, non vérifiée |
 | 01.06 | Validée | 16/20 | Supposée, non vérifiée |
 | 02.01 | Validée | 14/20 | Supposée, non vérifiée |
-| 02.02 | À faire | — | — |
+| 02.02 | Validée | 16/20 | Supposée, non vérifiée |
 | 02.03 | À faire | — | — |
 | 02.04 | À faire | — | — |
 | 02.05 | À faire | — | — |

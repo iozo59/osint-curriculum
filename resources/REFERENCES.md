@@ -100,6 +100,22 @@ Références contrôlées au fil du cursus ; les dates et modalités de consulta
 - Passages : « Without documentation, it didn’t happen », « Tips for thorough documentation », notamment « Record your process » : traçabilité des actions, résultats, dates, outils et tentatives infructueuses, protection du journal.
 - Portée : guide méthodologique ; les huit champs du journal et les exemples sont des adaptations IOZO, pas une norme officielle de chaîne de conservation.
 
+## M07 — Nature et rôle des sources
+
+- Organisme : Abertay University, Student and Academic Services.
+- Document : [Primary, secondary and other source types](https://intranet.abertay.ac.uk/students/skills-hub/guides/researching/source-types/primaryvssecondarysources/).
+- Consultation directe : 2026-12-05 ; date exacte de publication non indiquée.
+- Passages : « What are primary, secondary and tertiary sources? », « How can source categories overlap? », « Which source types should I use? ».
+- Portée : classification selon la relation à la question, indépendamment de la fiabilité ; intérêt, méthodes, financement et transparence à examiner. Guide universitaire adapté à l'OSINT.
+
+## M08 — Qualification des sources
+
+- Organisme : Australian National University, Academic Skills.
+- Document : [Finding and evaluating sources](https://www.anu.edu.au/students/academic-skills/study-skills/finding-and-evaluating-sources).
+- Consultation directe : 2026-12-05 ; date exacte de publication non déterminée.
+- Passage : étape 1, « Primary, secondary and tertiary sources » ; exemples et variation selon la question de recherche.
+- Portée : démarche universitaire de recherche et d'évaluation. Les exemples de musée, de provenance, de dépendance et de verdicts sont des applications pédagogiques IOZO.
+
 ## R01 — Opérateurs de recherche Google
 
 - Organisme : Google, Aide Recherche Google.

@@ -37,4 +37,27 @@ La méthode reste manuelle ; aucune collecte, aucun verdict ni aucune validation
 
 Commande de lecture : `exiftool -G1 -a -s photo.jpg`.
 
+## Codes-barres et QR codes
+
+### ZBar / qrencode
+
+| Champ | Information |
+|---|---|
+| Usage | Générer des QR codes de test et décoder localement les codes-barres/QR d'une image, sans ouvrir les liens |
+| Sources officielles | [ZBar — paquet Arch](https://archlinux.org/packages/extra/x86_64/zbar/), [qrencode — paquet Arch](https://archlinux.org/packages/extra/x86_64/qrencode/) |
+| Versions installées dans Oz le 2026-12-05 | ZBar 0.23.95-3 ; qrencode 4.1.1-4 (versions des paquets Arch, suffixe pkgrel inclus) |
+| Lanceurs | `~/Tools/zbar/launch` et `~/Tools/qrencode/launch` |
+| Installation | Extraction des exécutables CLI et bibliothèques propres depuis les paquets signés ; aucun privilège administrateur ni changement du système |
+| Isolation | Bubblewrap, réseau coupé, bibliothèques système en lecture seule, image explicitement sélectionnée ou sortie dédiée, limites de ressources |
+| Mise à jour | Détection Quickshell ; installation des versions compatibles après confirmation, signature vérifiée, test avant remplacement atomique |
+| Limites | Données du QR non fiables, ne pas ouvrir automatiquement les liens ; pas de VM ; dépendances système et noyau partagés ; pas de validation d'authenticité du contenu |
+| État | Déploiement assisté et tests synthétiques réalisés ; manipulation autonome de l'apprenant non encore évaluée, pas de note |
+
+```bash
+~/Tools/qrencode/launch -o iozo.png "IOZO - Mission accomplie"
+~/Tools/zbar/launch --quiet --raw ~/Tools/qrencode/output/iozo.png
+```
+
+Le générateur accepte un nom de sortie PNG sans chemin et ne remplace pas un fichier existant. Le décodeur reçoit une image explicitement choisie. Le réseau n'est utilisé que pour les catalogues et téléchargements lors des vérifications/mises à jour. L'intégration éventuelle dans IOZO Workbench reste un chantier distinct ; aucun module Workbench n'est annoncé comme disponible.
+
 Les futures intégrations seront documentées avec leurs tests, limites, versions et règles de confidentialité.

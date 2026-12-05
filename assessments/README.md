@@ -21,8 +21,9 @@
 | 006 — [M03 : plan de recherche](../exercises/S01/01.05/) | 2026-12-03 | 14/20 | Validée (autonomie supposée) |
 | 007 — [R01 : recherche documentaire](../exercises/S01/01.06/) | 2026-12-04 | 16/20 | Validée (autonomie supposée) |
 | 008 — [M04 : journal de recherche](../exercises/S02/02.01/) | 2026-12-05 | 14/20 | Validée (autonomie supposée) |
+| 009 — [M05 : qualification des sources](../exercises/S02/02.02/) | 2026-12-05 | 16/20 | Validée (autonomie supposée) |
 
-Barèmes spécifiques et corrections : [M01](../exercises/S01/01.02/CORRECTION.md), [M02](../exercises/S01/01.03/CORRECTION.md), [D01](../exercises/S01/01.04/CORRECTION.md), [M03](../exercises/S01/01.05/CORRECTION.md), [R01](../exercises/S01/01.06/CORRECTION.md), [M04](../exercises/S02/02.01/CORRECTION.md).
+Barèmes spécifiques et corrections : [M01](../exercises/S01/01.02/CORRECTION.md), [M02](../exercises/S01/01.03/CORRECTION.md), [D01](../exercises/S01/01.04/CORRECTION.md), [M03](../exercises/S01/01.05/CORRECTION.md), [R01](../exercises/S01/01.06/CORRECTION.md), [M04](../exercises/S02/02.01/CORRECTION.md), [M05](../exercises/S02/02.02/CORRECTION.md).
 
 ## Examens de phase
 
@@ -40,4 +41,4 @@ Les sujets seront communiqués au moment de l'évaluation. Les outils autorisés
 
 Seuil : 14/20. Chaque exercice peut avoir un barème adapté à ses objectifs ; le barème général figure dans METHODOLOGY.md. Une correction guidée ne vaut pas validation autonome. Conserver les tentatives précédentes et distinguer les travaux assistés. Ne pas compter les examens prévus comme réalisés.
 
-**État au 5 décembre 2026 :** 2 évaluations diagnostiques, 6 évaluations de leçon, 0 examen de phase, 5 leçons validées. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).
+**État au 5 décembre 2026 :** 2 évaluations diagnostiques, 7 évaluations de leçon, 0 examen de phase, 6 leçons validées. Les notes et le graphique sont centralisés dans [NOTES.md](../NOTES.md).

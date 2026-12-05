@@ -146,14 +146,18 @@ Consolider 01.01 et 01.03, puis poursuivre S02 avec 02.01 / M04 — Journal de r
 
 - [Cours 02.01 / M04 — Journal de recherche](modules/S02/02.01.md), étudié en anticipation de S02 ; [exercice](exercises/S02/02.01/) : rapport annuel 2023 de la CNIL. Évaluation 008 : 14/20. La source et le résultat (16 433 plaintes reçues) sont exacts ; une entrée documentée sur trois actions demandées. Vérification du PDF officiel et de la page imprimée 11 (page PDF 13) lors de la correction. Autonomie supposée, non vérifiée indépendamment.
 - Ajout du [modèle Markdown de journal](templates/research_log_template.md), sans reconstitution fictive des actions ni modification de la réponse originale.
+- Découverte libre de ZBar et qrencode : installation assistée sans privilège dans Tools à partir des paquets Arch signés, lanceurs isolés sans réseau, intégration au gestionnaire Quickshell. Tests synthétiques de génération/décodage et remplacement atomique de deux bundles jetables, signature invalide refusée. Les deux outils sont signalés à jour dans l'état IPC de Quickshell. Aucune mise à jour réelle disponible, aucune modification du système ni nouvelle note. Voir le [catalogue](resources/TOOLS.md).
+
+- Manipulation libre des huit images QR synthétiques par l’apprenant : cinq décodages réussis (original, incliné, flou léger, faible contraste, masque léger) ; trois échecs (minuscule, flou important, masque important), selon la sortie du terminal communiquée. Activité non notée, résultat limité à ce corpus.
+- [Cours 02.02 / M05](modules/S02/02.02.md) et [exercice sur les sources](exercises/S02/02.02/) : évaluation 009, 16/20. Toutes les classifications sont correctes ; indépendance des données et des analyses, méthode de résolution des contradictions et limites des données brutes à renforcer. Autonomie supposée, non vérifiée indépendamment.
 
 #### Bilan
 
-8 évaluations, moyenne 14,4/20 (115/8, arrondie), 5 unités validées sur 144. Les unités 01.01 et 01.03 restent en consolidation ; la fiche S01 conserve le bilan arrêté à la fin de S01.
+9 évaluations, moyenne 14,6/20 (131/9, arrondie), 6 unités validées sur 144. Les unités 01.01 et 01.03 restent en consolidation ; la fiche S01 conserve le bilan arrêté à la fin de S01.
 
 #### Suite prévue
 
-02.02 / M05 — Sources primaires, secondaires et tertiaires ; provenance et auteur. Réinvestir le journal au fil des exercices et prévoir les consolidations 01.01 et 01.03.
+02.03 / M06 — Pertinence, proximité, fiabilité, limites et authenticité d’une source. Réinvestir le journal au fil des exercices et prévoir les consolidations 01.01 et 01.03.
 
 ---
 

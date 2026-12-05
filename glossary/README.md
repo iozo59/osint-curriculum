@@ -2,7 +2,7 @@
 
 [Accueil](../README.md) · [Cours](../modules/) · [Références](../resources/REFERENCES.md)
 
-Vocabulaire bilingue des notions abordées dans les cours 01.01 à 02.01 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
+Vocabulaire bilingue des notions abordées dans les cours 01.01 à 02.02 et les ateliers complémentaires, y compris les premières corrections. Les définitions sont des reformulations pédagogiques, pas des citations officielles ni des compétences validées. Le glossaire sera complété au fil des leçons.
 
 | Français / terme | Anglais | Définition de travail | Leçon |
 |---|---|---|---|
@@ -64,6 +64,16 @@ Vocabulaire bilingue des notions abordées dans les cours 01.01 à 02.01 et les 
 | Version consolidée | Consolidated version | Texte intégrant les modifications applicables à la date sélectionnée. | 01.06 |
 | Entrée en vigueur | Entry into force | Date à partir de laquelle les dispositions concernées prennent effet. | 01.06 |
 | Source primaire | Primary source | Document, observation ou témoignage directement lié au fait étudié. Son statut ne garantit pas sa fiabilité. | 01.01 |
+| Source secondaire | Secondary source | Analyse, interprétation ou compte rendu de sources antérieures pour la question étudiée. | 02.02 |
+| Source tertiaire | Tertiary source | Compilation ou organisation d'autres sources pour la question étudiée. | 02.02 |
+| Provenance | Provenance | Origine d'un élément et parcours de sa production jusqu'à sa consultation. | 02.02 |
+| Auteur | Author | Personne ou organisme ayant rédigé un document. | 02.02 |
+| Producteur | Data producer | Acteur ayant produit les données ou l'information examinées. | 02.02 |
+| Éditeur | Publisher | Acteur qui publie le document. | 02.02 |
+| Hébergeur | Host | Service qui met le document à disposition. | 02.02 |
+| Relais | Redistributor | Acteur qui reprend ou republie une information. | 02.02 |
+| Origine commune | Common origin | Source ou ensemble de données partagé par plusieurs éléments. | 02.02 |
+| Indépendance analytique | Analytical independence | Production d'une analyse distincte, qui peut néanmoins reposer sur les mêmes données. | 02.02 |
 | Traitement | Processing | Opérations appliquées aux données personnelles, dont collecte, conservation, consultation, analyse et diffusion. | 01.04 |
 | Traçabilité | Traceability | Documentation permettant de retrouver les sources, les étapes et les décisions. | 01.01 |
 | Vie privée | Privacy | Sphère de vie protégée par le droit, notamment l’article 9 du Code civil. | 01.04 |

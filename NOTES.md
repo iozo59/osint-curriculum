@@ -10,19 +10,19 @@
 
 | Indicateur | Résultat |
 |---|---:|
-| Évaluations notées | 8 |
-| Moyenne arithmétique | **14,4 / 20** |
+| Évaluations notées | 9 |
+| Moyenne arithmétique | **14,6 / 20** |
 | Meilleure note | 17 / 20 |
-| Dernière note | 14 / 20 |
-| Évolution depuis la première note | +2 points |
+| Dernière note | 16 / 20 |
+| Évolution depuis la première note | +4 points |
 | Seuil de validation | 14 / 20 |
-| Leçons validées | 5 / 144 |
+| Leçons validées | 6 / 144 |
 
-La V1.2 a élargi le nombre d’unités prévues sans modifier les acquis antérieurs. Après l’évaluation 008, la moyenne exacte est 115/8 = 14,375, soit 14,4/20 après arrondi à une décimale.
+La V1.2 a élargi le nombre d’unités prévues sans modifier les acquis antérieurs. Après l’évaluation 009, la moyenne exacte est 131/9, soit 14,6/20 après arrondi à une décimale.
 
 ## 02 / Évolution des résultats
 
-![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20, 14/20, 16/20, 14/20 ; seuil de validation 14/20](assets/grades.svg)
+![Évolution des notes : 12/20, 13/20, 17/20, 12/20, 17/20, 14/20, 16/20, 14/20, 16/20 ; seuil de validation 14/20](assets/grades.svg)
 
 Les notes sont présentées dans l’ordre des évaluations, sur une échelle fixe de 0 à 20. La ligne de seuil indique la note minimale de validation ; atteindre ce seuil ne dispense pas de vérifier les compétences attendues.
 
@@ -38,6 +38,7 @@ Les notes sont présentées dans l’ordre des évaluations, sur une échelle fi
 | 006 | 2026-12-03 | [01.05 / M03 — Plan de recherche](exercises/S01/01.05/) | Méthodologie | 14 | Validée |
 | 007 | 2026-12-04 | [01.06 / R01 — Recherche documentaire](exercises/S01/01.06/) | Recherche | 16 | Validée |
 | 008 | 2026-12-05 | [02.01 / M04 — Journal de recherche](exercises/S02/02.01/) | Méthodologie | 14 | Validée |
+| 009 | 2026-12-05 | [02.02 / M05 — Qualification des sources](exercises/S02/02.02/) | Méthodologie | 16 | Validée |
 
 ### Barème des diagnostics 001 et 002
 
@@ -120,6 +121,17 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 | Conclusion et critères d'arrêt | 2 | 2 |
 | **Total** | **20** | **14** |
 
+### Barème spécifique M05 — 009
+
+| Critère | Maximum | 009 |
+|---|---:|---:|
+| Classification des sources | 5 | 5 |
+| Justification des classifications | 5 | 5 |
+| Provenance et attribution | 4 | 3 |
+| Dépendances et contradiction | 4 | 2 |
+| Conclusion | 2 | 1 |
+| **Total** | **20** | **16** |
+
 ## 04 / Appréciation pédagogique
 
 **Points positifs :** recherche documentaire, identification de sources primaires, amélioration de la traçabilité.
@@ -139,6 +151,8 @@ Validation sous réserve du respect des consignes d'autonomie. Le barème est di
 **Bilan R01 (4 décembre) :** décret correct, requête ciblée et trois dates exactes. À renforcer : version initiale, attribution du texte, citation précise du passage et critères d’arrêt explicites. Quatrième leçon validée (autonomie supposée, non vérifiée indépendamment).
 
 **Bilan M04 (5 décembre) :** source primaire pertinente et chiffre exact dès la première requête ; les huit champs sont présents. À renforcer : une entrée par action pertinente (une seule consignée, trois demandées), horodatage, référence documentaire complète et distinction observation/décision. Critère d’arrêt correct. Cinquième leçon validée au seuil, autonomie supposée, non vérifiée indépendamment.
+
+**Bilan M05 (5 décembre) :** cinq classifications et justifications correctes, bonne vigilance sur les intérêts et les mandats. À renforcer : attribution des auteurs et relais, origine commune des données et indépendance analytique, vérifications concrètes des contradictions et verdict explicite. Des données brutes ne garantissent pas une exactitude absolue. Sixième leçon validée (autonomie supposée, non vérifiée indépendamment).
 
 ## 05 / Règles de suivi
 

@@ -1,5 +1,14 @@
 # Historique
 
+## 2026-12-05 — Leçon M05
+
+- Cours 02.02, énoncé, réponse originale et correction 009 (16/20) ajoutés.
+- Références M07–M08, glossaire, carnet de notes, graphique, index, journal et progression synchronisés. Résultat de l’atelier QR consigné sans notation.
+
+## 2026-12-05 — Découverte QR et règles d'installation
+
+- Documentation de ZBar et qrencode, de leur déploiement isolé et de la gestion des mises à jour ; formalisation des contraintes de Tools dans les conventions. Activité assistée, non notée.
+
 ## 2026-12-05 — Leçon M04
 
 - Cours 02.01, énoncé, réponse originale et correction 008 (14/20) ajoutés ; source officielle vérifiée.

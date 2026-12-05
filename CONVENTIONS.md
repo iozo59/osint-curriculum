@@ -124,6 +124,14 @@ Appliquer la [charte éthique](ETHICS.md) avant collecte, avant conservation et 
 - Vérifier les risques de divulgation indirecte (métadonnées, captures, chemins, données identifiantes). Anonymiser lorsque nécessaire.
 - Suspendre une action ou une diffusion en cas d'incertitude juridique ou éthique. Le contenu non publiable reste en local ; le portfolio peut présenter un bilan non sensible.
 
+### Installation des outils dans Oz
+
+- La session Oz est non administratrice : aucun sudo, aucun changement des paquets système ni de la session personnelle. Installer les outils dans `~/Tools/<outil>/`, avec un lanceur dédié et les dépendances locales nécessaires lorsque possible.
+- Privilégier les sources officielles, vérifier signatures et empreintes avant exécution ; ne pas contourner les protections si une dépendance manque. Les bibliothèques système éventuellement réutilisées restent en lecture seule dans le bac à sable.
+- Isoler l'exécution avec Bubblewrap ; ne rendre accessibles que les fichiers et dossiers nécessaires. Couper le réseau lorsqu'il n'est pas utile à l'analyse. Documenter les limites réelles de l'isolation.
+- Enregistrer chaque outil installé dans le gestionnaire Tools de Quickshell (métadonnées et version locale) et vérifier sa présence. Ne permettre l'installation via le bouton qu'après confirmation et mise en place d'un mécanisme de mise à jour vérifié ; sinon afficher explicitement « Installation manuelle ».
+- Tester sur des données synthétiques, conserver les configurations et données de l'utilisateur lors des mises à jour, puis documenter les versions et limites dans [le catalogue](resources/TOOLS.md). Ne pas assimiler un test de déploiement à une validation pédagogique.
+
 ### Licence des contenus pédagogiques
 
 Les contenus originaux, dans la limite des droits détenus par leurs auteurs, sont sous [CC BY-NC-SA 4.0](LICENSE). Conserver les attributions et les licences des éléments de tiers ; ne pas les placer sous notre licence sans autorisation. Les logiciels éventuels auront une licence propre. Vérifier les droits de redistribution avant chaque publication.

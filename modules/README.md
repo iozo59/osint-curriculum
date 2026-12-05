@@ -22,7 +22,7 @@
 | Leçon | Domaine | État |
 |---|---|---|
 | [02.01 — M04 : Journal de recherche](S02/02.01.md) | Méthodologie | Validée — 14/20 |
-| 02.02 — M05 : Sources primaires, secondaires et tertiaires | Méthodologie | Prévue |
+| [02.02 — M05 : Sources primaires, secondaires et tertiaires](S02/02.02.md) | Méthodologie | Validée — 16/20 |
 | 02.03 — M06 : Pertinence, proximité, fiabilité, limites et authenticité | Méthodologie | Prévue |
 | 02.04 — D02 : Vie privée et données personnelles | Droit | Prévue |
 | 02.05 — R02 : Reformuler une requête et varier les moteurs | Recherche | Prévue |
