@@ -133,6 +133,24 @@ Analyse complémentaire des cinq balises communiquées : distinction entre les i
 
 Consolider 01.01 et 01.03, puis poursuivre S02 avec 02.01 / M04 — Journal de recherche : requêtes, résultats négatifs et piste suivante. Réinvestir la citation précise et les critères d’arrêt.
 
+### 2026-12-05 — Jour 005
+
+**Phase I · Révision S01 et anticipation de S02**
+
+**Temps de formation :** non mesuré.
+
+#### Travail réalisé
+
+- Création assistée de la [fiche récapitulative S01](modules/S01/RECAP.md), fondée sur les six cours, leurs corrections et l’atelier AT001 ; questions d’auto-révision et checklist. Aucune nouvelle évaluation ni validation.
+
+#### Bilan
+
+7 évaluations, moyenne 14,4/20, 4 unités validées sur 144. Les unités 01.01 et 01.03 restent en consolidation.
+
+#### Suite prévue
+
+À la demande de l’apprenant, anticiper 02.01 / M04 — Journal de recherche : requêtes, résultats négatifs et piste suivante, sans modifier les dates de la roadmap ni dispenser des consolidations prévues.
+
 ---
 
 **IOZO — Independent OSINT Learning Portfolio**

@@ -39,7 +39,7 @@ Cursus autodidacte structuré de renseignement en sources ouvertes et d’invest
 | **04** | Organisations, fraude, CTI, désinformation et veille | Avr. — début mai 2027 |
 | **05** | Investigations réelles, examen final et professionnalisation | Mai 2027 |
 
-→ [Consulter les 144 micro-leçons](ROADMAP.md)
+→ [Consulter les 144 micro-leçons](ROADMAP.md) · [Fiche de révision S01](modules/S01/RECAP.md)
 
 ## 03 / Learning by doing
 

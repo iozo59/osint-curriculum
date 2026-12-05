@@ -15,6 +15,8 @@
 | [01.05 — M03 : Construire un plan de recherche](S01/01.05.md) | Méthodologie | Validée — 14/20 |
 | [01.06 — R01 : Trouver une information et un document officiel](S01/01.06.md) | Recherche | Validée — 16/20 |
 
+**Révision S01 :** [fiche récapitulative complète — fondamentaux, méthode, droit, recherche et ExifTool](S01/RECAP.md). Quatre unités validées ; 01.01 et 01.03 restent en consolidation.
+
 ## Ateliers complémentaires
 
 | Atelier | Domaine | État |

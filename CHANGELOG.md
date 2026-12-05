@@ -1,5 +1,10 @@
 # Historique
 
+## 2026-12-05 — Fiche de révision S01
+
+- Synthèse des six cours de S01, des corrections et de l’atelier AT001 ; aide-mémoire, exemples, références et questions d’auto-révision.
+- Ajout des liens dans les index ; aucun changement des notes, des réponses originales ou des validations.
+
 ## 2026-12-04 — Leçon R01
 
 - Ajout du cours 01.06, de l’énoncé, de la réponse originale et de la correction (évaluation 007 : 16/20).
